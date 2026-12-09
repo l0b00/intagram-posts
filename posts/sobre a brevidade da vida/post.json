@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"tipo": "capa", "rotulo": "Sêneca · Sobre a Brevidade da Vida", "titulo": "A vida não é curta. Nós é que a desperdiçamos.", "subtitulo": "Uma ideia de quase 2.000 anos que continua atual."},
+    {"tipo": "citacao", "texto": "Não é que tenhamos pouco tempo, mas sim que perdemos muito dele.", "autor": "Sêneca", "obra": "Sobre a Brevidade da Vida"},
+    {"tipo": "texto", "titulo": "O que Sêneca quis dizer", "corpo": "Para ele, ninguém deixaria um estranho tomar seu dinheiro. Mas entregamos nosso tempo a qualquer um: a compromissos que não importam, a preocupações com o que os outros pensam, a planos que adiamos para “um dia”."},
+    {"tipo": "texto", "titulo": "Como aplicar hoje", "corpo": "1. Pergunte: isso merece meu tempo?\n\n2. Pare de adiar o que importa para um futuro que não está garantido.\n\n3. Trate suas horas como trataria seu dinheiro."},
+    {"tipo": "fim", "texto": "Em que você tem gastado seu tempo ultimamente?"}
+  ]
+}
