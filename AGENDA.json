@@ -19,5 +19,54 @@
     "midia": [
       "stories/nietzsche porque/story.mp4"
     ]
+  },
+  {
+    "id": "post pascal repouso no quarto",
+    "quando": "2026-12-10T18:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/pascal repouso no quarto/slide_1.jpg"
+    ],
+    "legenda": "Pascal: a infelicidade de não saber ficar quieto num quarto.\n\nNo século XVII, Pascal já dizia que fugimos do silêncio porque, sozinhos e sem distração, somos obrigados a pensar na nossa própria vida. Hoje a fuga cabe no bolso: basta um minuto de espera para pegarmos o celular. Talvez o desconforto de ficar parado seja justamente o lugar onde a gente se encontra.\n\nMande para quem não consegue ficar cinco minutos sem o celular (ou salve para lembrar disso da próxima vez).\n\nQuando foi a última vez que você ficou em silêncio, sem nada para fazer?\n\n#pascal #filosofia #silencio #reflexao #livros"
+  },
+  {
+    "id": "story marco aurelio vinganca",
+    "quando": "2026-12-10T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/marco aurelio vinganca/story.mp4"
+    ]
+  },
+  {
+    "id": "story pergunta reler livro",
+    "quando": "2026-12-10T10:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta reler livro/story.mp4"
+    ]
+  },
+  {
+    "id": "story tolstoi ivan ilitch",
+    "quando": "2026-12-10T13:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/tolstoi ivan ilitch/story.mp4"
+    ]
+  },
+  {
+    "id": "story dostoievski fuzilamento",
+    "quando": "2026-12-10T16:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/dostoievski fuzilamento/story.mp4"
+    ]
+  },
+  {
+    "id": "story chamada pascal quarto",
+    "quando": "2026-12-10T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada pascal quarto/story.mp4"
+    ]
   }
 ]
