@@ -34,8 +34,11 @@ AGENDA = RAIZ / "AGENDA.json"   # escrita so pelo Claude (itens a publicar)
 STATUS = RAIZ / "STATUS.json"   # escrita so por este script (resultado de cada item, por id)
 REPO = os.environ.get("GITHUB_REPOSITORY", "l0b00/intagram-posts")
 VERSAO = os.environ.get("IG_API_VERSION", "v25.0")
-BASE = f"https://graph.instagram.com/{VERSAO}"
-TOKEN = os.environ.get("IG_ACCESS_TOKEN", "")
+TOKEN = os.environ.get("IG_ACCESS_TOKEN", "").strip().strip('"').strip("'")
+# Token do login do Instagram comeca com "IG" e usa graph.instagram.com.
+# Token do login unificado / usuario do sistema (comeca com "EAA") usa graph.facebook.com.
+HOST = "graph.instagram.com" if TOKEN.startswith("IG") else "graph.facebook.com"
+BASE = f"https://{HOST}/{VERSAO}"
 IG_ID = os.environ.get("IG_USER_ID", "")
 ATRASO_MAX = timedelta(hours=6)  # item vencido ha mais que isso nao e publicado (vira "expirado")
 
@@ -111,10 +114,9 @@ def publicar_item(item, sha):
 
 
 def teste():
-    eu = chamar("GET", "me", {"fields": "user_id,username,account_type"})
-    print(f"Conta: @{eu.get('username')} | tipo: {eu.get('account_type')} | user_id: {eu.get('user_id')}")
-    if IG_ID and str(eu.get("user_id")) != str(IG_ID):
-        print(f"AVISO: IG_USER_ID ({IG_ID}) diferente do user_id do token ({eu.get('user_id')})")
+    print(f"Token: comeca com '{TOKEN[:3]}', {len(TOKEN)} caracteres | API: {HOST}")
+    conta = chamar("GET", IG_ID, {"fields": "username"})
+    print(f"Conta: @{conta.get('username')} | id: {IG_ID}")
     lim = chamar("GET", f"{IG_ID}/content_publishing_limit", {"fields": "config,quota_usage"})
     print(f"Limite de publicacao: {json.dumps(lim.get('data', lim), ensure_ascii=False)}")
     print("OK: token valido e conta acessivel.")
