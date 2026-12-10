@@ -25,7 +25,7 @@ FUNDO = (28, 26, 23)
 TEXTO = (239, 230, 214)
 SUAVE = (168, 158, 142)
 OURO = (201, 164, 92)
-PERFIL = "@0_leitor00"
+
 
 FONTS = Path(__file__).resolve().parent.parent / "fonts"
 
@@ -88,7 +88,6 @@ def base(n, total):
     d.rectangle([40, 40, W - 40, H - 40], outline=(60, 55, 48), width=2)
     # rodape
     f = sans(26)
-    d.text((MARGEM, H - 110), PERFIL, font=f, fill=SUAVE)
     if total > 1:
         txt = f"{n}/{total}"
         d.text((W - MARGEM - d.textlength(txt, font=f), H - 110), txt, font=f, fill=SUAVE)
@@ -159,10 +158,7 @@ def slide_fim(s, n, total):
     f, linhas, t = ajustar(d, s.get("texto", "Salve para reler depois."), lambda x: italico(x, 450), larg, 400, 58, 36)
     alt = len(linhas) * t * 1.4
     y = (H - alt) / 2 - 60
-    y = desenhar_linhas(d, linhas, f, t, y, TEXTO, 1.4, centro=True)
-    y += 50
-    fp = serif(36, 600)
-    d.text(((W - d.textlength(PERFIL, font=fp)) / 2, y), PERFIL, font=fp, fill=OURO)
+    desenhar_linhas(d, linhas, f, t, y, TEXTO, 1.4, centro=True)
     return img
 
 
