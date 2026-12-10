@@ -34,5 +34,10 @@
   "story chamada pascal quarto": {
     "status": "pelo metricool",
     "obs": "API do Instagram bloqueada (API access blocked) em 2026-12-10; agendado no Metricool"
+  },
+  "story tolstoi ivan ilitch": {
+    "status": "erro",
+    "erro": "POST 17841452491194844/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ArDh64y_0TmM-hpm9uDcZXv\"}}",
+    "em": "2026-12-10T16:32:48+00:00"
   }
 }
