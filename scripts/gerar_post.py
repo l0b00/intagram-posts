@@ -1,4 +1,4 @@
-"""Gera as artes de um post do @vitor.guada a partir de um JSON.
+"""Gera as artes de um post do @0_leitor00 a partir de um JSON.
 
 Uso: python3 scripts/gerar_post.py posts/<pasta>/post.json
 Saida: slide_1.jpg, slide_2.jpg ... na mesma pasta do JSON.
@@ -25,7 +25,7 @@ FUNDO = (28, 26, 23)
 TEXTO = (239, 230, 214)
 SUAVE = (168, 158, 142)
 OURO = (201, 164, 92)
-PERFIL = "@vitor.guada"
+PERFIL = "@0_leitor00"
 
 FONTS = Path(__file__).resolve().parent.parent / "fonts"
 

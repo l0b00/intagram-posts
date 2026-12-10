@@ -1,4 +1,4 @@
-# Histórico de posts (@vitor.guada)
+# Histórico de posts (@0_leitor00)
 
 Um post por linha, o mais recente no fim. Usado para não repetir autores, livros e ideias.
 
