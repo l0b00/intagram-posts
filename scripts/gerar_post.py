@@ -15,8 +15,10 @@ Formato do JSON (post do feed, 1080x1350):
 
 Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "...",
   "texto": "...", "autor": "...", "obra": "...", "apoio": "..."}]}  (so "texto" e obrigatorio)
+  Gera slide_1.jpg e story.mp4 (video de 15s; mude com "duracao": N). Publique o story.mp4.
 """
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -216,6 +218,21 @@ def main(caminho):
         out = caminho.parent / f"slide_{i}.jpg"
         img.save(out, "JPEG", quality=92)
         saidas.append(out)
+    if dados.get("formato") == "story":
+        # Story de imagem fica so ~5s na tela; gera um video de 15s (minimo pedido pelo Vitor).
+        dur = int(dados.get("duracao", 15))
+        video = caminho.parent / "story.mp4"
+        subprocess.run([
+            "ffmpeg", "-y", "-loglevel", "error",
+            "-loop", "1", "-framerate", "30", "-i", str(saidas[0]),
+            "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+            "-t", str(dur),
+            "-vf", "fade=t=in:st=0:d=0.6,format=yuv420p",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30",
+            "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart",
+            str(video),
+        ], check=True)
+        saidas.append(video)
     for o in saidas:
         print(o)
 
