@@ -3,7 +3,7 @@
 Uso: python3 scripts/gerar_post.py posts/<pasta>/post.json
 Saida: slide_1.jpg, slide_2.jpg ... na mesma pasta do JSON.
 
-Formato do JSON:
+Formato do JSON (post do feed, 1080x1350):
 {
   "slides": [
     {"tipo": "citacao", "texto": "...", "autor": "Seneca", "obra": "Cartas a Lucilio"},
@@ -12,6 +12,9 @@ Formato do JSON:
     {"tipo": "fim", "texto": "Salve para reler depois."}
   ]
 }
+
+Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "...",
+  "texto": "...", "autor": "...", "obra": "...", "apoio": "..."}]}  (so "texto" e obrigatorio)
 """
 import json
 import sys
@@ -165,9 +168,46 @@ def slide_fim(s, n, total):
 TIPOS = {"citacao": slide_citacao, "capa": slide_capa, "texto": slide_texto, "fim": slide_fim}
 
 
+def slide_story(s, n, total):
+    """Story vertical: texto principal centralizado, linha de apoio opcional."""
+    img = Image.new("RGB", (W, H), FUNDO)
+    d = ImageDraw.Draw(img)
+    d.rectangle([40, 40, W - 40, H - 40], outline=(60, 55, 48), width=2)
+    larg = W - 2 * MARGEM
+    y = 380
+    if s.get("rotulo"):
+        f = sans(30)
+        r = s["rotulo"].upper()
+        d.text(((W - d.textlength(r, font=f)) / 2, y), r, font=f, fill=OURO)
+    f, linhas, t = ajustar(d, s["texto"], lambda x: italico(x, 450), larg, 800, 76, 40)
+    alt = len(linhas) * t * 1.4
+    y = (H - alt) / 2 - 80
+    y = desenhar_linhas(d, linhas, f, t, y, TEXTO, 1.4, centro=True)
+    if s.get("autor"):
+        y += 50
+        d.line([W / 2 - 40, y, W / 2 + 40, y], fill=OURO, width=3)
+        y += 35
+        fa = serif(40, 600)
+        d.text(((W - d.textlength(s["autor"], font=fa)) / 2, y), s["autor"], font=fa, fill=TEXTO)
+        y += 55
+        if s.get("obra"):
+            fo = italico(32)
+            d.text(((W - d.textlength(s["obra"], font=fo)) / 2, y), s["obra"], font=fo, fill=SUAVE)
+    if s.get("apoio"):
+        f2, l2, t2 = ajustar(d, s["apoio"], lambda x: serif(x, 400), larg, 260, 40, 28)
+        desenhar_linhas(d, l2, f2, t2, H - 300 - len(l2) * t2 * 1.4 / 2, SUAVE, 1.4, centro=True)
+    return img
+
+
+TIPOS["story"] = slide_story
+
+
 def main(caminho):
+    global W, H
     caminho = Path(caminho)
     dados = json.loads(caminho.read_text(encoding="utf-8"))
+    if dados.get("formato") == "story":
+        W, H = 1080, 1920
     slides = dados["slides"]
     total = len(slides)
     saidas = []
