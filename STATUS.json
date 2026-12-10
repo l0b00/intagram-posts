@@ -22,5 +22,10 @@
     "media_id": "18122950126778988",
     "link": "https://www.instagram.com/stories/0_leitor00/4049109799895116280",
     "publicado_em": "2026-12-10T14:05:19+00:00"
+  },
+  "story tolstoi ivan ilitch": {
+    "status": "erro",
+    "erro": "POST 17841452491194844/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"Alzd1zJGqypR3Vl9P_3XIg_\"}}",
+    "em": "2026-12-10T16:04:49+00:00"
   }
 }
