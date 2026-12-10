@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "story nietzsche porque",
+    "quando": "2026-12-09T23:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/nietzsche porque/story.mp4"
+    ]
+  }
+]
