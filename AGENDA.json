@@ -1,5 +1,18 @@
 [
   {
+    "id": "post sobre a brevidade da vida",
+    "quando": "2026-12-10T08:00:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/sobre a brevidade da vida/slide_1.jpg",
+      "posts/sobre a brevidade da vida/slide_2.jpg",
+      "posts/sobre a brevidade da vida/slide_3.jpg",
+      "posts/sobre a brevidade da vida/slide_4.jpg",
+      "posts/sobre a brevidade da vida/slide_5.jpg"
+    ],
+    "legenda": "(publicado pelo Metricool, agendado antes da migração para a API)"
+  },
+  {
     "id": "story nietzsche porque",
     "quando": "2026-12-09T23:30:00-03:00",
     "tipo": "STORY",
