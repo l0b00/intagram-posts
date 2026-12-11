@@ -18,6 +18,11 @@ Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "
   Gera slide_1.jpg e story.mp4 (video de 15s; mude com "duracao": N). Publique o story.mp4.
   Musica: story com "autor" ganha a musica de fundo; os outros saem mudos. Para mudar num story,
   ponha "musica": true ou false ao lado de "formato".
+
+Reel (1080x1920, 15s, com musica): {"formato": "reel", "slides": [{"tipo": "reel", "gancho": "...",
+  "texto": "...", "autor": "...", "obra": "...", "fim": "..."}]}  ("gancho" e "texto" obrigatorios)
+  O gancho (ate ~30 letras) abre o video; depois o texto (ate ~120 letras) aparece linha por linha.
+  Gera reel.mp4 e capa.jpg. Publique os dois: "midia": [".../reel.mp4", ".../capa.jpg"].
 """
 import json
 import subprocess
@@ -208,12 +213,120 @@ def slide_story(s, n, total):
 TIPOS["story"] = slide_story
 
 
+# ---------- Reel: o texto entra aos poucos (a tela do Instagram cobre o rodape e o lado direito,
+# entao tudo fica no miolo, que tambem e o pedaco que aparece na grade do perfil)
+MARGEM_REEL = 140
+
+
+def camada(linhas, f, cor, entrelinha=1.4):
+    """Texto centralizado num PNG transparente da largura do video."""
+    passo = int(f.size * entrelinha)
+    img = Image.new("RGBA", (W, passo * len(linhas) + f.size // 2), (*cor, 0))
+    d = ImageDraw.Draw(img)
+    for i, l in enumerate(linhas):
+        d.text(((W - d.textlength(l, font=f)) / 2, i * passo), l, font=f, fill=(*cor, 255))
+    return img
+
+
+def montar_reel(s, dur):
+    """Devolve as camadas: (imagem, y, entra, sai). sai=None fica ate o fim."""
+    d = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    larg = W - 2 * MARGEM_REEL
+    borda = Image.new("RGBA", (W, H), (60, 55, 48, 0))  # a mesma dos stories
+    ImageDraw.Draw(borda).rectangle([40, 40, W - 40, H - 40], outline=(60, 55, 48, 255), width=2)
+    camadas = [(borda, 0, 0, None)]
+
+    f, linhas, t = ajustar(d, s["gancho"], lambda x: serif(x, 650), larg, 520, 96, 56, 1.25)
+    img = camada(linhas, f, OURO, 1.25)
+    camadas.append((img, int(H / 2 - 60 - len(linhas) * t * 1.25 / 2), 0, 2.5))
+
+    f, linhas, t = ajustar(d, s["texto"], lambda x: italico(x, 450), larg, 720, 76, 44)
+    passo = int(t * 1.4)
+    y = int(H / 2 - 160 - len(linhas) * passo / 2)
+    intervalo = min(1.1, 4.8 / len(linhas))
+    quando = 2.9
+    for l in linhas:
+        camadas.append((camada([l], f, TEXTO), y, quando, None))
+        y += passo
+        quando += intervalo
+
+    if s.get("autor"):
+        y += 45
+        linha = Image.new("RGBA", (W, 4), (*OURO, 0))
+        ImageDraw.Draw(linha).rectangle([W // 2 - 40, 0, W // 2 + 40, 2], fill=(*OURO, 255))
+        camadas.append((linha, y, quando, None))
+        y += 35
+        camadas.append((camada([s["autor"]], serif(42, 600), TEXTO), y, quando, None))
+        y += 60
+        if s.get("obra"):
+            camadas.append((camada([s["obra"]], italico(34), SUAVE), y, quando, None))
+            y += 50
+        quando += 0.8
+    if s.get("fim"):
+        f, linhas, t = ajustar(d, s["fim"], lambda x: serif(x, 400), larg, 160, 40, 30)
+        camadas.append((camada(linhas, f, OURO), max(y + 90, 1340), max(quando + 0.6, dur - 5), None))
+    return camadas
+
+
+def gerar_reel(s, dados, pasta):
+    import tempfile
+    dur = int(dados.get("duracao", 15))
+    camadas = montar_reel(s, dur)
+    # capa: o pensamento, sem o gancho nem a chamada final
+    capa = Image.new("RGB", (W, H), FUNDO)
+    for img, y, _, sai in (camadas[:-1] if s.get("fim") else camadas):
+        if sai is None:
+            capa.paste(img, (0, y), img)
+    capa.save(pasta / "capa.jpg", "JPEG", quality=92)
+    with tempfile.TemporaryDirectory() as tmp:
+        cor = "0x%02X%02X%02X" % FUNDO
+        entradas = ["-f", "lavfi", "-i", f"color=c={cor}:s={W}x{H}:r=30:d={dur}"]
+        filtros, atual = ["[0:v]format=gbrp[v0]"], "v0"
+        for i, (img, y, entra, sai) in enumerate(camadas, 1):
+            png = Path(tmp) / f"c{i}.png"
+            img.save(png)
+            entradas += ["-loop", "1", "-framerate", "30", "-t", str(dur), "-i", str(png)]
+            efeito = "format=rgba"
+            if entra > 0:
+                efeito += f",fade=t=in:st={entra:.2f}:d=0.7:alpha=1"
+            if sai is not None:
+                efeito += f",fade=t=out:st={sai:.2f}:d=0.4:alpha=1"
+            filtros.append(f"[{i}:v]{efeito}[c{i}]")
+            filtros.append(f"[{atual}][c{i}]overlay=0:{y}:format=gbrp[v{i}]")
+            atual = f"v{i}"
+        filtros.append(f"[{atual}]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[v]")
+        audio, filtro, taxa = faixa_de_audio(dados.get("musica", True), dur)
+        video = pasta / "reel.mp4"
+        subprocess.run([
+            "ffmpeg", "-y", "-loglevel", "error", *entradas, *audio,
+            "-filter_complex", ";".join(filtros),
+            "-map", "[v]", "-map", f"{len(camadas) + 1}:a", "-t", str(dur), *filtro,
+            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-g", "60",
+            "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
+            "-c:a", "aac", "-b:a", taxa, "-movflags", "+faststart",
+            str(video),
+        ], check=True)
+    return [video, pasta / "capa.jpg"]
+
+
+def faixa_de_audio(com_musica, dur):
+    """Entrada, filtro e taxa de som para o ffmpeg. Sem musica (ou sem o arquivo), faixa muda."""
+    if com_musica and MUSICA.exists():
+        return (["-i", str(MUSICA)],
+                ["-af", f"afade=t=in:st=0:d=0.3,afade=t=out:st={max(dur - 2, 0)}:d=2,apad"], "128k")
+    return ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"], [], "64k"
+
+
 def main(caminho):
     global W, H
     caminho = Path(caminho)
     dados = json.loads(caminho.read_text(encoding="utf-8"))
-    if dados.get("formato") == "story":
+    if dados.get("formato") in ("story", "reel"):
         W, H = 1080, 1920
+    if dados.get("formato") == "reel":
+        for o in gerar_reel(dados["slides"][0], dados, caminho.parent):
+            print(o)
+        return
     slides = dados["slides"]
     total = len(slides)
     saidas = []
@@ -227,14 +340,7 @@ def main(caminho):
         dur = int(dados.get("duracao", 15))
         video = caminho.parent / "story.mp4"
         com_musica = dados.get("musica", any(s.get("autor") for s in slides))
-        if com_musica and MUSICA.exists():
-            audio = ["-i", str(MUSICA)]
-            filtro = ["-af", f"afade=t=in:st=0:d=0.3,afade=t=out:st={max(dur - 2, 0)}:d=2,apad"]
-            taxa = "128k"
-        else:  # faixa muda
-            audio = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
-            filtro = []
-            taxa = "64k"
+        audio, filtro, taxa = faixa_de_audio(com_musica, dur)
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error",
             "-loop", "1", "-framerate", "30", "-i", str(saidas[0]),

@@ -13,3 +13,4 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-10 | 13:00 | story | tolstoi ivan ilitch | Tolstói, A Morte de Ivan Ilitch | Recomendação: viver para parecer x para ser |
 | 2026-12-10 | 16:00 | story | dostoievski fuzilamento | Dostoiévski, O Idiota | Você sabia: execução simulada de 1849 |
 | 2026-12-10 | 21:00 | story | chamada pascal quarto | Pascal, Pensamentos | Chamada para o post do dia |
+| 2026-12-11 | 18:00 | reel | marco aurelio vinganca | Marco Aurélio, Meditações | A melhor vingança é não se igualar (o mesmo pensamento do story de 10/12) |
