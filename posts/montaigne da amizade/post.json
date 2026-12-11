@@ -1,0 +1,10 @@
+{
+  "slides": [
+    {"tipo": "capa", "rotulo": "Montaigne · Ensaios", "titulo": "Tem um amigo que você não sabe explicar por quê?", "subtitulo": "Montaigne tentou explicar o dele. E não conseguiu."},
+    {"tipo": "citacao", "texto": "Se insistirem para que eu diga por que o amava, sinto que só posso responder: porque era ele, porque era eu.", "autor": "Montaigne", "obra": "Ensaios, “Da amizade”"},
+    {"tipo": "texto", "titulo": "Quem era “ele”", "corpo": "Étienne de La Boétie, o melhor amigo de Montaigne. Ele morreu em 1563, com apenas 32 anos. Anos depois, Montaigne escreveu esse ensaio ainda tentando entender o que tinha perdido."},
+    {"tipo": "texto", "titulo": "O que Montaigne quis dizer", "corpo": "A maioria das amizades tem um motivo: trabalho, vizinhança, interesse em comum. Quando o motivo acaba, elas acabam junto.\n\nA amizade verdadeira não tem motivo. Não é uma troca. É o encontro de duas pessoas inteiras."},
+    {"tipo": "texto", "titulo": "Como levar para a vida", "corpo": "1. Não meça amigos pela utilidade.\n\n2. Diga a quem importa o que essa pessoa significa, enquanto há tempo.\n\n3. Poucos amigos verdadeiros valem mais que muitos convenientes."},
+    {"tipo": "fim", "texto": "Pensou em alguém? Mande para essa pessoa."}
+  ]
+}

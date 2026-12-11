@@ -14,3 +14,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-10 | 16:00 | story | dostoievski fuzilamento | Dostoiévski, O Idiota | Você sabia: execução simulada de 1849 |
 | 2026-12-10 | 21:00 | story | chamada pascal quarto | Pascal, Pensamentos | Chamada para o post do dia |
 | 2026-12-11 | 18:00 | reel | marco aurelio vinganca | Marco Aurélio, Meditações | A melhor vingança é não se igualar (o mesmo pensamento do story de 10/12) |
+| 2026-12-11 | 08:00 | carrossel | montaigne da amizade | Montaigne, Ensaios ("Da amizade") | Amizade verdadeira não se explica: "porque era ele, porque era eu" |
+| 2026-12-11 | 07:30 | story | kierkegaard viver para frente | Kierkegaard, Diários | Vida compreendida para trás, vivida para a frente |
+| 2026-12-11 | 10:30 | story | pergunta livro para amigo | (pergunta) | Que livro você daria a um amigo em momento difícil |
+| 2026-12-11 | 13:00 | story | machado bras cubas | Machado de Assis, Memórias Póstumas de Brás Cubas | Recomendação: o defunto autor que ri de todos |
+| 2026-12-11 | 16:00 | story | kafka max brod | Kafka / Max Brod | Você sabia: Brod não queimou os manuscritos |
+| 2026-12-11 | 21:00 | story | chamada montaigne amizade | Montaigne, Ensaios | Chamada para o post do dia |
