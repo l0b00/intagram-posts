@@ -39,5 +39,11 @@
     "status": "erro",
     "erro": "POST 17841452491194844/media -> HTTP 400: {\"error\":{\"message\":\"API access blocked.\",\"code\":200,\"type\":\"OAuthException\",\"error_subcode\":5258005,\"fbtrace_id\":\"ArDh64y_0TmM-hpm9uDcZXv\"}}",
     "em": "2026-12-10T16:32:48+00:00"
+  },
+  "story kierkegaard viver para frente": {
+    "status": "publicado",
+    "media_id": "18135209215769727",
+    "link": "https://www.instagram.com/stories/0_leitor00/4049730331304401408",
+    "publicado_em": "2026-12-11T10:37:59+00:00"
   }
 }
