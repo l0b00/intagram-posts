@@ -16,6 +16,8 @@ Formato do JSON (post do feed, 1080x1350):
 Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "...",
   "texto": "...", "autor": "...", "obra": "...", "apoio": "..."}]}  (so "texto" e obrigatorio)
   Gera slide_1.jpg e story.mp4 (video de 15s; mude com "duracao": N). Publique o story.mp4.
+  Musica: story com "autor" ganha a musica de fundo; os outros saem mudos. Para mudar num story,
+  ponha "musica": true ou false ao lado de "formato".
 """
 import json
 import subprocess
@@ -32,7 +34,9 @@ SUAVE = (168, 158, 142)
 OURO = (201, 164, 92)
 
 
-FONTS = Path(__file__).resolve().parent.parent / "fonts"
+RAIZ = Path(__file__).resolve().parent.parent
+FONTS = RAIZ / "fonts"
+MUSICA = RAIZ / "musicas" / "satie_gymnopedie_1.m4a"  # 30s, ja no volume certo
 
 
 def fonte(nome, tamanho, peso=None):
@@ -222,14 +226,25 @@ def main(caminho):
         # Story de imagem fica so ~5s na tela; gera um video de 15s (minimo pedido pelo Vitor).
         dur = int(dados.get("duracao", 15))
         video = caminho.parent / "story.mp4"
+        com_musica = dados.get("musica", any(s.get("autor") for s in slides))
+        if com_musica and MUSICA.exists():
+            audio = ["-i", str(MUSICA)]
+            filtro = ["-af", f"afade=t=in:st=0:d=0.3,afade=t=out:st={max(dur - 2, 0)}:d=2,apad"]
+            taxa = "128k"
+        else:  # faixa muda
+            audio = ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+            filtro = []
+            taxa = "64k"
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error",
             "-loop", "1", "-framerate", "30", "-i", str(saidas[0]),
-            "-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100",
+            *audio,
+            "-map", "0:v", "-map", "1:a",
             "-t", str(dur),
+            *filtro,
             "-vf", "fade=t=in:st=0:d=0.6,format=yuv420p",
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30",
-            "-c:a", "aac", "-b:a", "64k", "-shortest", "-movflags", "+faststart",
+            "-c:a", "aac", "-b:a", taxa, "-shortest", "-movflags", "+faststart",
             str(video),
         ], check=True)
         saidas.append(video)

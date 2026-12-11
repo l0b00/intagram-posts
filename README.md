@@ -16,6 +16,7 @@ Conteúdo e publicação automática do Instagram **@0_leitor00** (livros e filo
 - `HISTORICO.md`: tudo o que já foi feito, para não repetir temas
 - `posts/`, `stories/`: artes de cada publicação
 - `fonts/`: Lora (OFL) e DejaVu Sans
+- `musicas/`: música de fundo dos stories com autor. Satie, Gymnopédie nº 1, por Robin Alciatore, da [Musopen](https://musopen.org) (domínio público)
 
 ## Teste manual
 Actions → "Publicar no Instagram" → Run workflow (com "teste" marcado só confere token e conta).
