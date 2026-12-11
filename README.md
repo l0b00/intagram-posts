@@ -8,12 +8,13 @@ Conteúdo e publicação automática do Instagram **@0_leitor00** (livros e filo
 3. Se algo falhar, o Actions abre uma *issue* neste repositório (o GitHub te avisa por e-mail).
 4. Toda segunda o Actions também testa se o token continua válido.
 
-## O que sai por dia (decisão do Vitor, 11/12/2026)
-- **08:00:** 1 post do feed, alternando carrossel e imagem (os reels não contam na alternância).
-- **18:00:** 1 Reel (tipo `REEL`), no lugar do antigo segundo post. Se já houver um REEL para as 18:00 do dia, não criar outro item nesse horário.
-- **07:30, 10:30, 13:00, 16:00 e 21:00:** 5 stories.
+## O que sai por dia (decisão do Vitor, 11/12/2026; vale desde 12/12/2026)
+- **07:30:** story com pergunta para responder por DM.
+- **08:00 e 12:30:** 2 posts do feed, alternando carrossel e imagem (os reels não contam na alternância).
+- **10:00 e 18:00:** 2 Reels (tipo `REEL`), com frases de pensadores e livros e música. São os picos do público no Metricool.
+- **21:00:** story chamando para o Reel das 18:00.
 
-Reel: um pensamento com música, de 15 s, em `reels/<tema>/post.json` (formato no cabeçalho de `scripts/gerar_post.py`). Pode reaproveitar o pensamento de um story de dias anteriores, mas nunca o de outro Reel. Na AGENDA: `"tipo": "REEL"`, `"midia": ["reels/<tema>/reel.mp4", "reels/<tema>/capa.jpg"]` e legenda como a dos posts. No HISTORICO: formato `reel`.
+Reel: um pensamento com música, de 15 s, em `reels/<tema>/post.json` (formato no cabeçalho de `scripts/gerar_post.py`). Pode reaproveitar o pensamento de um story de dias anteriores, mas nunca o de outro Reel; os dois Reels do dia são de autores diferentes. Na AGENDA: `"tipo": "REEL"`, `"midia": ["reels/<tema>/reel.mp4", "reels/<tema>/capa.jpg"]` e legenda como a dos posts. No HISTORICO: formato `reel`.
 
 ## Arquivos
 - `scripts/gerar_post.py`: gera os slides (feed 1080x1350; story 1080x1920 + vídeo de 15s; reel 1080x1920 com música)
