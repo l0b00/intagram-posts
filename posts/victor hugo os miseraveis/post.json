@@ -1,0 +1,9 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "Victor Hugo · Os Miseráveis", "titulo": "Alguém já te deu uma chance que você não merecia?", "subtitulo": "Um par de castiçais mudou a vida de Jean Valjean."},
+ {"tipo": "texto", "titulo": "A cena", "corpo": "Jean Valjean sai da prisão depois de 19 anos. Ninguém o recebe, só um bispo, que lhe dá jantar e cama.\n\nDe madrugada, Valjean foge levando a prataria da casa. A polícia o prende e o traz de volta."},
+ {"tipo": "texto", "titulo": "O que o bispo faz", "corpo": "Em vez de acusá-lo, o bispo diz aos guardas que a prata foi um presente. E ainda entrega a Valjean os castiçais que, segundo ele, tinham ficado para trás."},
+ {"tipo": "citacao", "texto": "Jean Valjean, meu irmão, você não pertence mais ao mal, mas ao bem. É a sua alma que eu compro.", "autor": "Victor Hugo", "obra": "Os Miseráveis"},
+ {"tipo": "texto", "titulo": "A ideia de Hugo", "corpo": "Punição ensina medo. Ser tratado melhor do que merecemos ensina outra coisa: que ainda podemos ser outra pessoa.\n\nValjean passa o resto do livro tentando ser digno daquela noite."},
+ {"tipo": "texto", "titulo": "Como levar para a vida", "corpo": "1. Às vezes a resposta que transforma alguém é a que ele não espera.\n\n2. Lembre quem acreditou em você antes de você mesmo.\n\n3. Uma segunda chance não é ingenuidade quando é dada de olhos abertos."},
+ {"tipo": "fim", "texto": "Mande para quem já te deu uma segunda chance."}
+]}

@@ -20,3 +20,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-11 | 13:00 | story | machado bras cubas | Machado de Assis, Memórias Póstumas de Brás Cubas | Recomendação: o defunto autor que ri de todos |
 | 2026-12-11 | 16:00 | story | kafka max brod | Kafka / Max Brod | Você sabia: Brod não queimou os manuscritos |
 | 2026-12-11 | 21:00 | story | chamada montaigne amizade | Montaigne, Ensaios | Chamada para o post do dia |
+| 2026-12-12 | 07:30 | story | pergunta frase que mudou | (pergunta) | Qual frase de livro mudou seu jeito de pensar (resposta por DM) |
+| 2026-12-12 | 08:00 | imagem | epicuro o que voce tem | Epicuro, Sentenças Vaticanas 35 | Não estragar o que tem desejando o que não tem |
+| 2026-12-12 | 10:00 | reel | socrates vida examinada | Sócrates, Apologia (Platão) | Uma vida sem exame não vale a pena ser vivida |
+| 2026-12-12 | 12:30 | carrossel | victor hugo os miseraveis | Victor Hugo, Os Miseráveis | O bispo e os castiçais: a segunda chance que transforma |
+| 2026-12-12 | 18:00 | reel | schopenhauer querer o que quer | Schopenhauer, Sobre a Liberdade da Vontade | Pode fazer o que quer, mas não querer o que quer |
+| 2026-12-12 | 21:00 | story | chamada schopenhauer querer | Schopenhauer | Chamada para o Reel das 18:00 |

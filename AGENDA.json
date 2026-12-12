@@ -132,5 +132,65 @@
     "midia": [
       "stories/chamada montaigne amizade/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta frase que mudou",
+    "quando": "2026-12-12T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta frase que mudou/story.mp4"
+    ]
+  },
+  {
+    "id": "post epicuro o que voce tem",
+    "quando": "2026-12-12T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/epicuro o que voce tem/slide_1.jpg"
+    ],
+    "legenda": "Epicuro e a armadilha de querer sempre mais.\n\nHá 2.300 anos, Epicuro já via o que hoje chamamos de \"nunca está bom\": a gente consegue o emprego, a casa, a pessoa, e logo passa a olhar para a próxima coisa. O que temos hoje um dia foi só um desejo, e se esquecemos disso, nada nunca basta.\n\nMande para quem vive querendo o próximo passo e esquece de olhar o caminho.\n\nO que você tem hoje que um dia foi só um sonho?\n\n#epicuro #filosofia #gratidao #filosofiagrega #reflexao"
+  },
+  {
+    "id": "reel socrates vida examinada",
+    "quando": "2026-12-12T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/socrates vida examinada/reel.mp4",
+      "reels/socrates vida examinada/capa.jpg"
+    ],
+    "legenda": "Sócrates: uma vida sem exame não vale a pena ser vivida.\n\nEle disse isso no próprio julgamento, segundo Platão, quando podia ter escapado da morte se aceitasse parar de fazer perguntas. Examinar a vida não é filosofar o dia inteiro: é parar de vez em quando e perguntar se aquilo que você faz ainda faz sentido para você.\n\nMande para quem vive no automático.\n\nQuando foi a última vez que você parou para pensar na própria vida?\n\n#socrates #platao #filosofia #filosofiagrega #autoconhecimento"
+  },
+  {
+    "id": "post victor hugo os miseraveis",
+    "quando": "2026-12-12T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/victor hugo os miseraveis/slide_1.jpg",
+      "posts/victor hugo os miseraveis/slide_2.jpg",
+      "posts/victor hugo os miseraveis/slide_3.jpg",
+      "posts/victor hugo os miseraveis/slide_4.jpg",
+      "posts/victor hugo os miseraveis/slide_5.jpg",
+      "posts/victor hugo os miseraveis/slide_6.jpg",
+      "posts/victor hugo os miseraveis/slide_7.jpg"
+    ],
+    "legenda": "Os Miseráveis, de Victor Hugo: a chance que ninguém merecia.\n\nJean Valjean rouba a prataria do único homem que o acolheu. Preso pela polícia, espera o pior. O bispo, em vez de acusá-lo, diz que foi presente e ainda lhe entrega os castiçais. É dessa noite que nasce o resto do livro.\n\nHugo mostra que punição ensina medo, mas ser tratado melhor do que merecemos pode ensinar alguém a ser outra pessoa.\n\nArraste para o lado e veja a cena e o que ela muda no dia a dia.\n\nMande para quem já te deu uma segunda chance.\n\nQuem acreditou em você antes de você mesmo?\n\n#osmiseraveis #victorhugo #literaturaclassica #livros #classicos"
+  },
+  {
+    "id": "reel schopenhauer querer o que quer",
+    "quando": "2026-12-12T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/schopenhauer querer o que quer/reel.mp4",
+      "reels/schopenhauer querer o que quer/capa.jpg"
+    ],
+    "legenda": "Schopenhauer: você pode fazer o que quer, mas não pode querer o que quer.\n\nVocê escolhe o que come, para onde vai, com quem fala. Mas escolheu sentir vontade daquilo? Para Schopenhauer, nossos desejos chegam antes da nossa decisão. Entender isso não tira a responsabilidade, mas ajuda a ser menos duro consigo mesmo e a desconfiar de cada vontade passageira.\n\nSalve para pensar nisso da próxima vez que um desejo bater forte.\n\nVocê acha que escolhe o que deseja?\n\n#schopenhauer #filosofia #livrearbitrio #reflexao #pensamentos"
+  },
+  {
+    "id": "story chamada schopenhauer querer",
+    "quando": "2026-12-12T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada schopenhauer querer/story.mp4"
+    ]
   }
 ]
