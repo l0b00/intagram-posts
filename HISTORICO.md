@@ -26,3 +26,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-12 | 12:30 | carrossel | victor hugo os miseraveis | Victor Hugo, Os Miseráveis | O bispo e os castiçais: a segunda chance que transforma |
 | 2026-12-12 | 18:00 | reel | schopenhauer querer o que quer | Schopenhauer, Sobre a Liberdade da Vontade | Pode fazer o que quer, mas não querer o que quer |
 | 2026-12-12 | 21:00 | story | chamada schopenhauer querer | Schopenhauer | Chamada para o Reel das 18:00 |
+| 2026-12-13 | 07:30 | story | pergunta conversar com autor | (pergunta) | Com que escritor você tomaria um café (resposta por DM) |
+| 2026-12-13 | 08:00 | imagem | rilke amar as perguntas | Rilke, Cartas a um Jovem Poeta | Ter paciência com o que não está resolvido e amar as próprias perguntas |
+| 2026-12-13 | 10:00 | reel | epicteto opinioes sobre as coisas | Epicteto, Manual | Não são as coisas que perturbam, mas as opiniões sobre elas (música: bach_preludio_bwv846) |
+| 2026-12-13 | 12:30 | carrossel | flaubert madame bovary | Flaubert, Madame Bovary | Bovarismo: achar que a vida de verdade está em outro lugar (comparação, redes) |
+| 2026-12-13 | 18:00 | reel | pascal razoes do coracao | Pascal, Pensamentos | O coração tem razões que a própria razão desconhece (música: chopin_noturno_op9_2) |
+| 2026-12-13 | 21:00 | story | chamada pascal coracao | Pascal | Chamada para o Reel das 18:00 |

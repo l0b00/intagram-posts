@@ -192,5 +192,65 @@
     "midia": [
       "stories/chamada schopenhauer querer/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta conversar com autor",
+    "quando": "2026-12-13T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta conversar com autor/story.mp4"
+    ]
+  },
+  {
+    "id": "post rilke amar as perguntas",
+    "quando": "2026-12-13T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/rilke amar as perguntas/slide_1.jpg"
+    ],
+    "legenda": "Rilke e a paciência com o que ainda não tem resposta.\n\nEm Cartas a um Jovem Poeta, Rilke responde a um rapaz cheio de dúvidas sobre a carreira e a vida. Em vez de dar respostas prontas, ele sugere outra coisa: conviver com as perguntas sem pressa de resolvê-las. Nem toda dúvida é um problema a ser eliminado hoje; algumas só se respondem vivendo.\n\nMande para quem está ansioso por uma resposta que ainda não chegou.\n\nQual pergunta você está aprendendo a carregar com calma?\n\n#rilke #cartasaumjovempoeta #literatura #reflexao #ansiedade"
+  },
+  {
+    "id": "reel epicteto opinioes sobre as coisas",
+    "quando": "2026-12-13T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/epicteto opinioes sobre as coisas/reel.mp4",
+      "reels/epicteto opinioes sobre as coisas/capa.jpg"
+    ],
+    "legenda": "Estoicismo: não são as coisas que te perturbam, é o que você pensa delas.\n\nO trânsito, a mensagem sem resposta, o comentário atravessado. Para Epicteto, entre o que acontece e o que sentimos existe um julgamento nosso. Não dá para controlar o fato, mas dá para rever a história que contamos sobre ele, e é aí que muita raiva perde a força.\n\nMande para quem se estressa à toa.\n\nO que te tirou do sério essa semana, e era tão grave assim?\n\n#estoicismo #epicteto #filosofia #filosofiaestoica #autocontrole"
+  },
+  {
+    "id": "post flaubert madame bovary",
+    "quando": "2026-12-13T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/flaubert madame bovary/slide_1.jpg",
+      "posts/flaubert madame bovary/slide_2.jpg",
+      "posts/flaubert madame bovary/slide_3.jpg",
+      "posts/flaubert madame bovary/slide_4.jpg",
+      "posts/flaubert madame bovary/slide_5.jpg",
+      "posts/flaubert madame bovary/slide_6.jpg",
+      "posts/flaubert madame bovary/slide_7.jpg"
+    ],
+    "legenda": "Madame Bovary, de Flaubert: quando a vida de verdade parece estar sempre em outro lugar.\n\nEmma Bovary cresceu lendo romances de paixão e se casou com um médico do interior. A vida real nunca chegou perto das histórias, e ela passou a desprezar tudo o que tinha. O nome disso virou bovarismo. Hoje, no lugar dos romances, temos o feed com a vida dos outros.\n\nArraste para o lado e veja o que Emma ensina sobre comparação.\n\nMande para quem vive achando que a felicidade está sempre em outro lugar.\n\nVocê já se pegou com bovarismo?\n\n#madamebovary #flaubert #literaturaclassica #livros #classicos"
+  },
+  {
+    "id": "reel pascal razoes do coracao",
+    "quando": "2026-12-13T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/pascal razoes do coracao/reel.mp4",
+      "reels/pascal razoes do coracao/capa.jpg"
+    ],
+    "legenda": "Pascal: o coração tem razões que a própria razão desconhece.\n\nPascal era matemático e inventou uma das primeiras calculadoras, e mesmo assim escreveu isso nos Pensamentos. Para ele, há coisas que conhecemos pelo coração antes de qualquer argumento: por que confiamos em alguém, por que amamos quem amamos. Nem tudo o que é verdadeiro cabe numa explicação.\n\nMande para quem você ama sem lógica.\n\nO que você ama sem conseguir explicar por quê?\n\n#pascal #blaisepascal #filosofia #amor #pensamentos"
+  },
+  {
+    "id": "story chamada pascal coracao",
+    "quando": "2026-12-13T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada pascal coracao/story.mp4"
+    ]
   }
 ]

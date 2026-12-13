@@ -1,0 +1,9 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "Flaubert · Madame Bovary", "titulo": "Você sente que a vida de verdade está em outro lugar?", "subtitulo": "Isso tem nome, e nasceu de um romance de 1857."},
+ {"tipo": "texto", "titulo": "Quem é Emma", "corpo": "Emma cresceu lendo romances de paixões e bailes. Casa com Charles, um médico do interior, bom e sem graça.\n\nA vida real nunca chega perto das histórias que ela leu. E ela passa o livro inteiro tentando fugir dela."},
+ {"tipo": "citacao", "texto": "Ela queria, ao mesmo tempo, morrer e morar em Paris.", "autor": "Gustave Flaubert", "obra": "Madame Bovary"},
+ {"tipo": "texto", "titulo": "O bovarismo", "corpo": "Anos depois, o filósofo Jules de Gaultier deu um nome a isso: bovarismo.\n\nÉ imaginar-se diferente do que se é e viver insatisfeito com a distância entre a vida sonhada e a vida que se tem."},
+ {"tipo": "texto", "titulo": "Emma hoje", "corpo": "Emma tinha romances. Nós temos o celular: a viagem dos outros, o corpo dos outros, o casamento dos outros.\n\nO problema não é sonhar. É usar o sonho para desprezar tudo o que é real."},
+ {"tipo": "texto", "titulo": "Como levar para a vida", "corpo": "1. Repare quando a comparação começa a azedar o seu dia.\n\n2. Pergunte se você quer aquela vida ou só a imagem dela.\n\n3. Procure o que dá para melhorar aqui, e não só a fuga para outro lugar."},
+ {"tipo": "fim", "texto": "Mande para quem vive achando que a felicidade está sempre em outro lugar."}
+]}
