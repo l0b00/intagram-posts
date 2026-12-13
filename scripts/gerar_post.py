@@ -23,10 +23,15 @@ Reel (1080x1920, 15s, com musica): {"formato": "reel", "slides": [{"tipo": "reel
   "texto": "...", "autor": "...", "obra": "...", "fim": "..."}]}  ("gancho" e "texto" obrigatorios)
   O gancho (ate ~30 letras) abre o video; depois o texto (ate ~120 letras) aparece linha por linha.
   Gera reel.mp4 e capa.jpg. Publique os dois: "midia": [".../reel.mp4", ".../capa.jpg"].
+
+Qual musica: ha varias em musicas/ (lista e creditos no README). Para escolher, ponha o nome do
+  arquivo sem ".m4a" no lugar do true, ex.: "musica": "chopin_noturno_op9_2". Com true (ou sem o
+  campo), o script escolhe uma pelo nome da pasta. Varie: nao repita a mesma musica no mesmo dia.
 """
 import json
 import subprocess
 import sys
+import zlib
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -41,7 +46,7 @@ OURO = (201, 164, 92)
 
 RAIZ = Path(__file__).resolve().parent.parent
 FONTS = RAIZ / "fonts"
-MUSICA = RAIZ / "musicas" / "satie_gymnopedie_1.m4a"  # 30s, ja no volume certo
+MUSICAS = RAIZ / "musicas"  # trechos de 30s, ja no volume certo
 
 
 def fonte(nome, tamanho, peso=None):
@@ -295,7 +300,7 @@ def gerar_reel(s, dados, pasta):
             filtros.append(f"[{atual}][c{i}]overlay=0:{y}:format=gbrp[v{i}]")
             atual = f"v{i}"
         filtros.append(f"[{atual}]scale=out_color_matrix=bt709:out_range=tv,format=yuv420p[v]")
-        audio, filtro, taxa = faixa_de_audio(dados.get("musica", True), dur)
+        audio, filtro, taxa = faixa_de_audio(dados.get("musica", True), pasta.name, dur)
         video = pasta / "reel.mp4"
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error", *entradas, *audio,
@@ -309,10 +314,25 @@ def gerar_reel(s, dados, pasta):
     return [video, pasta / "capa.jpg"]
 
 
-def faixa_de_audio(com_musica, dur):
-    """Entrada, filtro e taxa de som para o ffmpeg. Sem musica (ou sem o arquivo), faixa muda."""
-    if com_musica and MUSICA.exists():
-        return (["-i", str(MUSICA)],
+def escolher_musica(pedido, semente):
+    """pedido: false (sem musica), true (escolhe pela semente) ou o nome de um arquivo de musicas/."""
+    if not pedido:
+        return None
+    faixas = sorted(MUSICAS.glob("*.m4a"))
+    if isinstance(pedido, str):
+        escolhida = MUSICAS / f"{pedido}.m4a"
+        if not escolhida.exists():
+            sys.exit(f"Musica '{pedido}' nao existe. Opcoes: {', '.join(f.stem for f in faixas)}")
+        return escolhida
+    return faixas[zlib.crc32(semente.encode("utf-8")) % len(faixas)] if faixas else None
+
+
+def faixa_de_audio(pedido, semente, dur):
+    """Entrada, filtro e taxa de som para o ffmpeg. Sem musica (ou sem arquivo), faixa muda."""
+    musica = escolher_musica(pedido, semente)
+    if musica:
+        print(f"musica: {musica.stem}")
+        return (["-i", str(musica)],
                 ["-af", f"afade=t=in:st=0:d=0.3,afade=t=out:st={max(dur - 2, 0)}:d=2,apad"], "128k")
     return ["-f", "lavfi", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"], [], "64k"
 
@@ -340,7 +360,7 @@ def main(caminho):
         dur = int(dados.get("duracao", 15))
         video = caminho.parent / "story.mp4"
         com_musica = dados.get("musica", any(s.get("autor") for s in slides))
-        audio, filtro, taxa = faixa_de_audio(com_musica, dur)
+        audio, filtro, taxa = faixa_de_audio(com_musica, caminho.parent.name, dur)
         subprocess.run([
             "ffmpeg", "-y", "-loglevel", "error",
             "-loop", "1", "-framerate", "30", "-i", str(saidas[0]),

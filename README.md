@@ -24,7 +24,19 @@ Reel: um pensamento com música, de 15 s, em `reels/<tema>/post.json` (formato n
 - `HISTORICO.md`: tudo o que já foi feito, para não repetir temas
 - `posts/`, `reels/`, `stories/`: artes de cada publicação
 - `fonts/`: Lora (OFL) e DejaVu Sans
-- `musicas/`: música de fundo dos reels e dos stories com autor. Satie, Gymnopédie nº 1, por Robin Alciatore, da [Musopen](https://musopen.org) (domínio público)
+- `musicas/`: música de fundo dos reels e dos stories com autor (trechos de 30 s, todos no mesmo volume). Para escolher uma, ponha `"musica": "<nome do arquivo sem .m4a>"` no `post.json`; com `true`, o script escolhe pelo nome da pasta. Não repita a mesma música no mesmo dia. Todas são gravações em domínio público ou CC0, tiradas do Wikimedia Commons:
+
+| Arquivo | Música | Gravação | Licença |
+|---|---|---|---|
+| `satie_gymnopedie_1` | Satie, Gymnopédie nº 1 | Robin Alciatore, [Musopen](https://musopen.org) | domínio público |
+| `satie_gymnopedie_2_violao` | Satie, Gymnopédie nº 2 (violão) | Michael Laucke | domínio público |
+| `chopin_noturno_op9_2` | Chopin, Noturno op. 9 nº 2 | Frank Levy, Musopen | domínio público |
+| `chopin_preludio_op28_15` | Chopin, Prelúdio op. 28 nº 15 | Giorgi Latsabidze | domínio público |
+| `bach_preludio_bwv846` | Bach, Prelúdio em dó maior BWV 846 | Musopen | CC0 |
+| `bach_goldberg_aria` | Bach, Ária das Variações Goldberg | Musopen | CC0 |
+| `bach_concerto_italiano_andante` | Bach, Concerto Italiano BWV 971, Andante | Musopen | CC0 |
+| `schumann_traumerei` | Schumann, Träumerei (Cenas Infantis op. 15 nº 7) | Musopen | domínio público |
+| `beethoven_sonata_ao_luar` | Beethoven, Sonata ao Luar, 1º movimento | Paul Pitman, Musopen | domínio público |
 
 ## Teste manual
 Actions → "Publicar no Instagram" → Run workflow (com "teste" marcado só confere token e conta).
