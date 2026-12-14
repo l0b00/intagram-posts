@@ -252,5 +252,64 @@
     "midia": [
       "stories/chamada pascal coracao/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta livro abandonado",
+    "quando": "2026-12-14T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta livro abandonado/story.mp4"
+    ]
+  },
+  {
+    "id": "post dostoievski nao minta para si",
+    "quando": "2026-12-14T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/dostoievski nao minta para si/slide_1.jpg"
+    ],
+    "legenda": "Dostoiévski, Os Irmãos Karamázov: a mentira mais perigosa é a que contamos para nós mesmos.\n\nO conselho vem do monge Zóssima, um dos personagens mais sábios do romance. Mentir para os outros cansa; mentir para si mesmo vicia. \"Estou bem nesse emprego\", \"essa relação vai mudar\", \"amanhã eu começo\". Repetida muitas vezes, a desculpa vira o óculos pelo qual vemos tudo, e aí fica difícil enxergar qualquer verdade.\n\nMande para quem precisa ouvir isso com carinho.\n\nQual desculpa você já percebeu que contava para si mesmo?\n\n#dostoievski #osirmaoskaramazov #literaturarussa #autoconhecimento #livros"
+  },
+  {
+    "id": "reel nietzsche porque da vida",
+    "quando": "2026-12-14T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/nietzsche porque da vida/reel.mp4",
+      "reels/nietzsche porque da vida/capa.jpg"
+    ],
+    "legenda": "Nietzsche: quem tem um porquê suporta quase qualquer como.\n\nA frase está no Crepúsculo dos Ídolos. O cansaço raramente vem só do esforço; vem do esforço sem sentido. Quando a gente sabe para que está fazendo algo, a rotina pesada, a espera e o recomeço ficam suportáveis. Quando não sabe, até o fácil pesa.\n\nMande para quem pensa em desistir.\n\nQual é o seu porquê hoje?\n\n#nietzsche #filosofia #sentidodavida #motivacao #reflexao"
+  },
+  {
+    "id": "post aristoteles uma andorinha",
+    "quando": "2026-12-14T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/aristoteles uma andorinha/slide_1.jpg",
+      "posts/aristoteles uma andorinha/slide_2.jpg",
+      "posts/aristoteles uma andorinha/slide_3.jpg",
+      "posts/aristoteles uma andorinha/slide_4.jpg",
+      "posts/aristoteles uma andorinha/slide_5.jpg",
+      "posts/aristoteles uma andorinha/slide_6.jpg"
+    ],
+    "legenda": "Aristóteles: um dia bom não faz uma vida feliz, e um dia ruim também não estraga tudo.\n\nNa Ética a Nicômaco, ele usa a imagem da andorinha para dizer que a felicidade não é um momento, é o jeito como a vida inteira é vivida. E o caráter se constrói pelo que repetimos: ninguém nasce justo ou corajoso, a gente se torna praticando.\n\nArraste para o lado e veja como levar isso para a rotina.\n\nMande para quem acha que um dia ruim estragou tudo.\n\nQue hábito pequeno você está repetindo este ano?\n\n#aristoteles #eticaanicomaco #filosofia #habitos #felicidade"
+  },
+  {
+    "id": "reel kierkegaard compreender para tras",
+    "quando": "2026-12-14T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/kierkegaard compreender para tras/reel.mp4",
+      "reels/kierkegaard compreender para tras/capa.jpg"
+    ],
+    "legenda": "Kierkegaard: a vida se entende para trás, mas se vive para a frente.\n\nEle anotou isso nos diários. Quase nada faz sentido enquanto está acontecendo: o término, a mudança de cidade, o emprego que não deu certo. Só depois os pontos se ligam. O problema é que não dá para esperar entender tudo para começar a viver.\n\nMande para quem se sente perdido.\n\nQue fase da sua vida só fez sentido depois?\n\n#kierkegaard #filosofia #existencialismo #reflexao #sentidodavida"
+  },
+  {
+    "id": "story chamada kierkegaard tras",
+    "quando": "2026-12-14T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada kierkegaard tras/story.mp4"
+    ]
   }
 ]

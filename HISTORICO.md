@@ -32,3 +32,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-13 | 12:30 | carrossel | flaubert madame bovary | Flaubert, Madame Bovary | Bovarismo: achar que a vida de verdade está em outro lugar (comparação, redes) |
 | 2026-12-13 | 18:00 | reel | pascal razoes do coracao | Pascal, Pensamentos | O coração tem razões que a própria razão desconhece (música: chopin_noturno_op9_2) |
 | 2026-12-13 | 21:00 | story | chamada pascal coracao | Pascal | Chamada para o Reel das 18:00 |
+| 2026-12-14 | 07:30 | story | pergunta livro abandonado | (pergunta) | Qual livro você começou e nunca terminou (resposta por DM) |
+| 2026-12-14 | 08:00 | imagem | dostoievski nao minta para si | Dostoiévski, Os Irmãos Karamázov | Zóssima: acima de tudo, não minta para si mesmo |
+| 2026-12-14 | 10:00 | reel | nietzsche porque da vida | Nietzsche, Crepúsculo dos Ídolos | Quem tem um porquê suporta quase qualquer como (mesmo pensamento do story de 09/12; música: beethoven_sonata_ao_luar) |
+| 2026-12-14 | 12:30 | carrossel | aristoteles uma andorinha | Aristóteles, Ética a Nicômaco | Uma andorinha não faz verão: felicidade e caráter vêm do que repetimos |
+| 2026-12-14 | 18:00 | reel | kierkegaard compreender para tras | Kierkegaard, Diários | Vida compreendida para trás, vivida para a frente (mesmo pensamento do story de 11/12; música: schumann_traumerei) |
+| 2026-12-14 | 21:00 | story | chamada kierkegaard tras | Kierkegaard | Chamada para o Reel das 18:00 |
