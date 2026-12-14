@@ -19,9 +19,10 @@ Story (1080x1920): {"formato": "story", "slides": [{"tipo": "story", "rotulo": "
   Musica: story com "autor" ganha a musica de fundo; os outros saem mudos. Para mudar num story,
   ponha "musica": true ou false ao lado de "formato".
 
-Reel (1080x1920, 15s, com musica): {"formato": "reel", "slides": [{"tipo": "reel", "gancho": "...",
+Reel (1080x1920, 9s, com musica): {"formato": "reel", "slides": [{"tipo": "reel", "gancho": "...",
   "texto": "...", "autor": "...", "obra": "...", "fim": "..."}]}  ("gancho" e "texto" obrigatorios)
-  O gancho (ate ~30 letras) abre o video; depois o texto (ate ~120 letras) aparece linha por linha.
+  O gancho (ate ~30 letras) some em 1,6s; depois o texto (ate ~120 letras) entra inteiro, junto com
+  autor e obra, para quem sai cedo ja ler a frase. Duracao padrao 9s (mude com "duracao": N).
   Gera reel.mp4 e capa.jpg. Publique os dois: "midia": [".../reel.mp4", ".../capa.jpg"].
 
 Qual musica: ha varias em musicas/ (lista e creditos no README). Para escolher, ponha o nome do
@@ -218,9 +219,11 @@ def slide_story(s, n, total):
 TIPOS["story"] = slide_story
 
 
-# ---------- Reel: o texto entra aos poucos (a tela do Instagram cobre o rodape e o lado direito,
+# ---------- Reel: gancho rapido e depois a frase inteira de uma vez (a tela do Instagram cobre o rodape e o lado direito,
 # entao tudo fica no miolo, que tambem e o pedaco que aparece na grade do perfil)
 MARGEM_REEL = 140
+REEL_GANCHO = 1.2  # quando o gancho comeca a sumir (fade de 0,4s: some em 1,6s)
+REEL_DURACAO = 9
 
 
 def camada(linhas, f, cor, entrelinha=1.4):
@@ -243,17 +246,15 @@ def montar_reel(s, dur):
 
     f, linhas, t = ajustar(d, s["gancho"], lambda x: serif(x, 650), larg, 520, 96, 56, 1.25)
     img = camada(linhas, f, OURO, 1.25)
-    camadas.append((img, int(H / 2 - 60 - len(linhas) * t * 1.25 / 2), 0, 2.5))
+    # o gancho abre no 1o quadro e some ate 1,6s (aos 66-86% de pulo, quase todos saem antes de 3s)
+    camadas.append((img, int(H / 2 - 60 - len(linhas) * t * 1.25 / 2), 0, REEL_GANCHO))
 
     f, linhas, t = ajustar(d, s["texto"], lambda x: italico(x, 450), larg, 720, 76, 44)
     passo = int(t * 1.4)
     y = int(H / 2 - 160 - len(linhas) * passo / 2)
-    intervalo = min(1.1, 4.8 / len(linhas))
-    quando = 2.9
-    for l in linhas:
-        camadas.append((camada([l], f, TEXTO), y, quando, None))
-        y += passo
-        quando += intervalo
+    quando = REEL_GANCHO + 0.4  # a frase inteira entra quando o gancho acaba de sumir
+    camadas.append((camada(linhas, f, TEXTO), y, quando, None))
+    y += passo * len(linhas)
 
     if s.get("autor"):
         y += 45
@@ -266,16 +267,15 @@ def montar_reel(s, dur):
         if s.get("obra"):
             camadas.append((camada([s["obra"]], italico(34), SUAVE), y, quando, None))
             y += 50
-        quando += 0.8
     if s.get("fim"):
         f, linhas, t = ajustar(d, s["fim"], lambda x: serif(x, 400), larg, 160, 40, 30)
-        camadas.append((camada(linhas, f, OURO), max(y + 90, 1340), max(quando + 0.6, dur - 5), None))
+        camadas.append((camada(linhas, f, OURO), max(y + 90, 1340), max(quando + 3, dur - 3.5), None))
     return camadas
 
 
 def gerar_reel(s, dados, pasta):
     import tempfile
-    dur = int(dados.get("duracao", 15))
+    dur = int(dados.get("duracao", REEL_DURACAO))
     camadas = montar_reel(s, dur)
     # capa: o pensamento, sem o gancho nem a chamada final
     capa = Image.new("RGB", (W, H), FUNDO)
@@ -293,7 +293,7 @@ def gerar_reel(s, dados, pasta):
             entradas += ["-loop", "1", "-framerate", "30", "-t", str(dur), "-i", str(png)]
             efeito = "format=rgba"
             if entra > 0:
-                efeito += f",fade=t=in:st={entra:.2f}:d=0.7:alpha=1"
+                efeito += f",fade=t=in:st={entra:.2f}:d=0.5:alpha=1"
             if sai is not None:
                 efeito += f",fade=t=out:st={sai:.2f}:d=0.4:alpha=1"
             filtros.append(f"[{i}:v]{efeito}[c{i}]")

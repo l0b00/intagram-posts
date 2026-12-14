@@ -14,10 +14,10 @@ Conteúdo e publicação automática do Instagram **@0_leitor00** (livros e filo
 - **10:00 e 18:00:** 2 Reels (tipo `REEL`), com frases de pensadores e livros e música. São os picos do público no Metricool.
 - **21:00:** story chamando para o Reel das 18:00.
 
-Reel: um pensamento com música, de 15 s, em `reels/<tema>/post.json` (formato no cabeçalho de `scripts/gerar_post.py`). Pode reaproveitar o pensamento de um story de dias anteriores, mas nunca o de outro Reel; os dois Reels do dia são de autores diferentes. Na AGENDA: `"tipo": "REEL"`, `"midia": ["reels/<tema>/reel.mp4", "reels/<tema>/capa.jpg"]` e legenda como a dos posts. No HISTORICO: formato `reel`.
+Reel: um pensamento com música, de 9 s (gancho de 1,6 s e depois a frase inteira), em `reels/<tema>/post.json` (formato no cabeçalho de `scripts/gerar_post.py`). Pode reaproveitar o pensamento de um story de dias anteriores, mas nunca o de outro Reel; os dois Reels do dia são de autores diferentes. Na AGENDA: `"tipo": "REEL"`, `"midia": ["reels/<tema>/reel.mp4", "reels/<tema>/capa.jpg"]` e legenda como a dos posts. No HISTORICO: formato `reel`.
 
 ## Arquivos
-- `scripts/gerar_post.py`: gera os slides (feed 1080x1350; story 1080x1920 + vídeo de 15s; reel 1080x1920 com música)
+- `scripts/gerar_post.py`: gera os slides (feed 1080x1350; story 1080x1920 + vídeo de 15s; reel 1080x1920 de 9s com música)
 - `scripts/publicar.py`: publica pela API (precisa dos segredos `IG_ACCESS_TOKEN` e `IG_USER_ID`)
 - `AGENDA.json`: fila de publicações (escrita pelo Claude)
 - `STATUS.json`: resultado de cada publicação (escrito pelo robô). Para tentar de novo um item com erro, apague a entrada dele aqui.
