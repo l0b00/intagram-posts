@@ -311,5 +311,64 @@
     "midia": [
       "stories/chamada kierkegaard tras/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta personagem parecido",
+    "quando": "2026-12-15T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta personagem parecido/story.mp4"
+    ]
+  },
+  {
+    "id": "post tolstoi familias felizes",
+    "quando": "2026-12-15T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/tolstoi familias felizes/slide_1.jpg"
+    ],
+    "legenda": "Tolstói, Anna Kariênina: a primeira frase mais famosa da literatura russa.\n\nA felicidade costuma ter os mesmos ingredientes: confiança, cuidado, conversa. Já a infelicidade inventa caminhos próprios, e cada casa esconde a sua. Por isso comparar a sua família com a foto bonita da família dos outros quase nunca é justo: você só vê o lado que dá para mostrar.\n\nMande para quem vive comparando a própria família com a dos outros.\n\nVocê concorda com Tolstói ou acha que a felicidade também é única?\n\n#tolstoi #annakarienina #literaturarussa #familia #livros"
+  },
+  {
+    "id": "reel seneca sofrer na imaginacao",
+    "quando": "2026-12-15T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/seneca sofrer na imaginacao/reel.mp4",
+      "reels/seneca sofrer na imaginacao/capa.jpg"
+    ],
+    "legenda": "Sêneca: sofremos mais na imaginação do que na realidade.\n\nEle escreveu isso numa das Cartas a Lucílio. A conversa difícil, o resultado do exame, a reunião de amanhã: a gente vive cada uma delas dez vezes antes de acontecer, e quase sempre no pior cenário. Quando a coisa chega, raramente é do tamanho que o medo desenhou.\n\nMande para quem sofre por antecipação.\n\nO que você já sofreu antes da hora e nem aconteceu?\n\n#seneca #estoicismo #ansiedade #filosofia #reflexao"
+  },
+  {
+    "id": "post kafka a metamorfose",
+    "quando": "2026-12-15T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/kafka a metamorfose/slide_1.jpg",
+      "posts/kafka a metamorfose/slide_2.jpg",
+      "posts/kafka a metamorfose/slide_3.jpg",
+      "posts/kafka a metamorfose/slide_4.jpg",
+      "posts/kafka a metamorfose/slide_5.jpg",
+      "posts/kafka a metamorfose/slide_6.jpg"
+    ],
+    "legenda": "Kafka, A Metamorfose: ele acorda transformado num inseto e a primeira preocupação é o trabalho.\n\nGregor Samsa sustentava a família e era amado por isso. Quando deixa de ser útil, vira um peso. O livro é estranho, mas a pergunta é bem comum: quanto do nosso valor a gente mede pelo quanto produz?\n\nArraste para o lado e veja como levar isso para a rotina.\n\nMande para quem sente culpa por descansar.\n\nVocê já se sentiu valorizado só quando estava rendendo?\n\n#kafka #ametamorfose #literatura #trabalho #livros"
+  },
+  {
+    "id": "reel marco aurelio obstaculo e caminho",
+    "quando": "2026-12-15T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/marco aurelio obstaculo e caminho/reel.mp4",
+      "reels/marco aurelio obstaculo e caminho/capa.jpg"
+    ],
+    "legenda": "Marco Aurélio: o que está no caminho se torna o caminho.\n\nNas Meditações, o imperador escreve que o obstáculo não para a ação, ele vira matéria para ela. O projeto que atrasou pede paciência; o não que você recebeu pede outro plano. Nem sempre dá para tirar a pedra, mas dá para decidir o que fazer com ela.\n\nMande para quem está travado.\n\nQue obstáculo acabou te levando para um lugar melhor?\n\n#marcoaurelio #estoicismo #filosofia #resiliencia #reflexao"
+  },
+  {
+    "id": "story chamada marco aurelio caminho",
+    "quando": "2026-12-15T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada marco aurelio caminho/story.mp4"
+    ]
   }
 ]

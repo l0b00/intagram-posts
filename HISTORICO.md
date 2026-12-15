@@ -38,3 +38,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-14 | 12:30 | carrossel | aristoteles uma andorinha | Aristóteles, Ética a Nicômaco | Uma andorinha não faz verão: felicidade e caráter vêm do que repetimos |
 | 2026-12-14 | 18:00 | reel | kierkegaard compreender para tras | Kierkegaard, Diários | Vida compreendida para trás, vivida para a frente (mesmo pensamento do story de 11/12; música: schumann_traumerei) |
 | 2026-12-14 | 21:00 | story | chamada kierkegaard tras | Kierkegaard | Chamada para o Reel das 18:00 |
+| 2026-12-15 | 07:30 | story | pergunta personagem parecido | (pergunta) | Qual personagem de livro é mais parecido com você (resposta por DM) |
+| 2026-12-15 | 08:00 | imagem | tolstoi familias felizes | Tolstói, Anna Kariênina | Famílias felizes se parecem; cada infeliz é infeliz à sua maneira (não comparar com a vitrine dos outros) |
+| 2026-12-15 | 10:00 | reel | seneca sofrer na imaginacao | Sêneca, Cartas a Lucílio (13) | Sofremos mais na imaginação do que na realidade (música: chopin_preludio_op28_15) |
+| 2026-12-15 | 12:30 | carrossel | kafka a metamorfose | Kafka, A Metamorfose | Gregor vira inseto e só pensa no trabalho: valor medido pela utilidade, culpa por descansar |
+| 2026-12-15 | 18:00 | reel | marco aurelio obstaculo e caminho | Marco Aurélio, Meditações (5.20) | O que está no caminho se torna o caminho (música: bach_concerto_italiano_andante) |
+| 2026-12-15 | 21:00 | story | chamada marco aurelio caminho | Marco Aurélio | Chamada para o Reel das 18:00 |

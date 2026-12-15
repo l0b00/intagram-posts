@@ -1,0 +1,8 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "Kafka · A Metamorfose", "titulo": "Ele virou um inseto. E a primeira preocupação foi o trabalho.", "subtitulo": "O livro mais estranho de Kafka fala de algo bem comum."},
+ {"tipo": "citacao", "texto": "Certa manhã, ao despertar de sonhos inquietos, Gregor Samsa encontrou-se em sua cama transformado num inseto monstruoso.", "autor": "Franz Kafka", "obra": "A Metamorfose"},
+ {"tipo": "texto", "titulo": "O que acontece", "corpo": "Gregor não pensa no próprio corpo. Pensa no trem que perdeu, no chefe, nas dívidas da família.\n\nEnquanto ele sustentava a casa, era amado. Quando deixa de ser útil, vira um peso, e a família, aos poucos, quer se livrar dele."},
+ {"tipo": "texto", "titulo": "O que Kafka mostra", "corpo": "A metamorfose não é só a de Gregor. É a dos outros, que passam a vê-lo pelo que ele não rende mais.\n\nA pergunta incômoda: quanto do carinho que recebemos depende do que entregamos?"},
+ {"tipo": "texto", "titulo": "Como levar para a vida", "corpo": "1. Você não é o seu cargo nem a sua produtividade.\n\n2. Cuide de quem está num momento em que não consegue render.\n\n3. Se a culpa por descansar é maior que o cansaço, algo está errado."},
+ {"tipo": "fim", "texto": "Mande para quem sente culpa por descansar."}
+]}
