@@ -234,5 +234,11 @@
     "status": "erro",
     "erro": "POST 17841452491194844/media_publish -> HTTP 403: {\"error\":{\"message\":\"Application request limit reached\",\"code\":4,\"type\":\"OAuthException\",\"error_subcode\":2207051,\"is_transient\":false,\"error_user_msg\":\"Restringimos determinadas atividades para proteger nossa comunidade. Diga-nos se você acha que cometemos um equívoco.\",\"error_user_title\":\"a ação foi bloqueada\",\"fbtrace_id\":\"Aq9OwYU-tEPioeEsTneP_Vd\"}}",
     "em": "2026-12-16T11:07:14+00:00"
+  },
+  "reel heraclito carater e destino": {
+    "status": "publicado",
+    "media_id": "18134742784871943",
+    "link": "https://www.instagram.com/reel/DhArScVosaW/",
+    "publicado_em": "2026-12-16T13:08:24+00:00"
   }
 }
