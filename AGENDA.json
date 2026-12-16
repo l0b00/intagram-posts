@@ -370,5 +370,64 @@
     "midia": [
       "stories/chamada marco aurelio caminho/story.mp4"
     ]
+  },
+  {
+    "id": "story dostoievski o jogador",
+    "quando": "2026-12-16T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/dostoievski o jogador/story.mp4"
+    ]
+  },
+  {
+    "id": "post wilde olhando as estrelas",
+    "quando": "2026-12-16T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/wilde olhando as estrelas/slide_1.jpg"
+    ],
+    "legenda": "Oscar Wilde: estamos todos na sarjeta, mas alguns de nós estão olhando para as estrelas.\n\nA frase aparece na peça O Leque de Lady Windermere. Ninguém escapa dos dias ruins, das contas, dos erros, do cansaço. A diferença não está em onde a gente está, mas para onde decide olhar enquanto está lá.\n\nMande para quem está num momento difícil e precisa lembrar disso.\n\nO que te faz olhar para cima quando tudo está pesado?\n\n#oscarwilde #literatura #frasesdelivros #esperanca #livros"
+  },
+  {
+    "id": "reel heraclito carater e destino",
+    "quando": "2026-12-16T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/heraclito carater e destino/reel.mp4",
+      "reels/heraclito carater e destino/capa.jpg"
+    ],
+    "legenda": "Heráclito: o caráter de um homem é o seu destino.\n\nO filósofo grego viveu há 2.500 anos e já desconfiava da desculpa do azar. O que a gente repete todo dia, como reage, o que aceita e o que recusa vai desenhando o caminho. Nem tudo depende de nós, mas muito mais do que gostaríamos de admitir.\n\nMande para quem culpa a sorte por tudo.\n\nVocê acredita mais em destino ou em escolhas?\n\n#heraclito #filosofiagrega #filosofia #autoconhecimento #reflexao"
+  },
+  {
+    "id": "post machado dom casmurro",
+    "quando": "2026-12-16T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/machado dom casmurro/slide_1.jpg",
+      "posts/machado dom casmurro/slide_2.jpg",
+      "posts/machado dom casmurro/slide_3.jpg",
+      "posts/machado dom casmurro/slide_4.jpg",
+      "posts/machado dom casmurro/slide_5.jpg",
+      "posts/machado dom casmurro/slide_6.jpg"
+    ],
+    "legenda": "Dom Casmurro, de Machado de Assis: Capitu traiu Bentinho? Talvez a pergunta esteja errada.\n\nTudo o que sabemos vem de Bentinho, um narrador ciumento que junta detalhes até que pareçam prova. Machado deixa a dúvida aberta de propósito: o livro fala menos de traição e mais de como a gente monta histórias sobre os outros com metade das informações.\n\nArraste para o lado e veja como levar isso para a vida.\n\nMande para quem já sofreu por uma história que inventou.\n\nE você: Capitu traiu ou não traiu?\n\n#machadodeassis #domcasmurro #literaturabrasileira #capitu #livros"
+  },
+  {
+    "id": "reel montaigne dizer bobagens",
+    "quando": "2026-12-16T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/montaigne dizer bobagens/reel.mp4",
+      "reels/montaigne dizer bobagens/capa.jpg"
+    ],
+    "legenda": "Montaigne: ninguém está livre de dizer bobagens.\n\nNos Ensaios, ele diz que o problema não é errar, é errar com toda a pompa. Todo mundo fala besteira, na reunião, no grupo da família, na discussão de bar. O perigo começa quando a gente defende a bobagem como se fosse verdade eterna, só para não dar o braço a torcer.\n\nMande para quem se leva a sério demais.\n\nQual foi a maior bobagem que você já defendeu com convicção?\n\n#montaigne #ensaios #filosofia #humildade #reflexao"
+  },
+  {
+    "id": "story chamada montaigne bobagens",
+    "quando": "2026-12-16T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada montaigne bobagens/story.mp4"
+    ]
   }
 ]

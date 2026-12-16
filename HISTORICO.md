@@ -44,3 +44,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-15 | 12:30 | carrossel | kafka a metamorfose | Kafka, A Metamorfose | Gregor vira inseto e só pensa no trabalho: valor medido pela utilidade, culpa por descansar |
 | 2026-12-15 | 18:00 | reel | marco aurelio obstaculo e caminho | Marco Aurélio, Meditações (5.20) | O que está no caminho se torna o caminho (música: bach_concerto_italiano_andante) |
 | 2026-12-15 | 21:00 | story | chamada marco aurelio caminho | Marco Aurélio | Chamada para o Reel das 18:00 |
+| 2026-12-16 | 07:30 | story | dostoievski o jogador | Dostoiévski, O Jogador | Você sabia: escreveu em 26 dias ditando para Anna Snitkina, com quem se casou (música: chopin_noturno_op9_2) |
+| 2026-12-16 | 08:00 | imagem | wilde olhando as estrelas | Oscar Wilde, O Leque de Lady Windermere | Todos na sarjeta, alguns olhando para as estrelas |
+| 2026-12-16 | 10:00 | reel | heraclito carater e destino | Heráclito, Fragmentos (B119) | O caráter de um homem é o seu destino (música: bach_goldberg_aria) |
+| 2026-12-16 | 12:30 | carrossel | machado dom casmurro | Machado de Assis, Dom Casmurro | Capitu traiu? Narrador ciumento: montar histórias com meia informação |
+| 2026-12-16 | 18:00 | reel | montaigne dizer bobagens | Montaigne, Ensaios (III, 1) | Ninguém está livre de dizer bobagens; o mal é dizê-las com seriedade (música: satie_gymnopedie_2_violao) |
+| 2026-12-16 | 21:00 | story | chamada montaigne bobagens | Montaigne | Chamada para o Reel das 18:00 |
