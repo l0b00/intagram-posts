@@ -50,3 +50,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-16 | 12:30 | carrossel | machado dom casmurro | Machado de Assis, Dom Casmurro | Capitu traiu? Narrador ciumento: montar histórias com meia informação |
 | 2026-12-16 | 18:00 | reel | montaigne dizer bobagens | Montaigne, Ensaios (III, 1) | Ninguém está livre de dizer bobagens; o mal é dizê-las com seriedade (música: satie_gymnopedie_2_violao) |
 | 2026-12-16 | 21:00 | story | chamada montaigne bobagens | Montaigne | Chamada para o Reel das 18:00 |
+| 2026-12-17 | 07:30 | story | pergunta prefiro nao | (pergunta) | Se pudesse dizer "prefiro não" a uma coisa da rotina, qual seria (resposta por DM; ligada ao carrossel de Bartleby) |
+| 2026-12-17 | 08:00 | imagem | thoreau silencioso desespero | Thoreau, Walden | A maioria leva uma vida de silencioso desespero; resignação é desespero confirmado |
+| 2026-12-17 | 10:00 | reel | epicuro nada e suficiente | Epicuro, Sentenças Vaticanas (68) | Nada é suficiente para quem acha pouco o suficiente (música: bach_preludio_bwv846) |
+| 2026-12-17 | 12:30 | carrossel | melville bartleby | Herman Melville, Bartleby, o Escrivão | "Eu preferiria não": saber dizer não x o não a tudo como esgotamento |
+| 2026-12-17 | 18:00 | reel | shakespeare duvidas traidoras | Shakespeare, Medida por Medida (I, 4) | Nossas dúvidas são traidoras, perdemos o bem por medo de tentar (música: beethoven_sonata_ao_luar) |
+| 2026-12-17 | 21:00 | story | chamada shakespeare duvidas | Shakespeare | Chamada para o Reel das 18:00 |

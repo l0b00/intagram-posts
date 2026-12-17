@@ -429,5 +429,64 @@
     "midia": [
       "stories/chamada montaigne bobagens/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta prefiro nao",
+    "quando": "2026-12-17T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta prefiro nao/story.mp4"
+    ]
+  },
+  {
+    "id": "post thoreau silencioso desespero",
+    "quando": "2026-12-17T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/thoreau silencioso desespero/slide_1.jpg"
+    ],
+    "legenda": "Thoreau, Walden: a vida em silencioso desespero.\n\nThoreau foi morar numa cabana no mato para descobrir do que a vida realmente precisava. Na volta, escreveu que a maioria de nós aceita uma rotina que não escolheu e chama isso de \"maturidade\".\n\nResignação é quando o \"um dia eu mudo\" vira \"é assim mesmo\". Nem sempre dá para largar tudo, mas dá para perceber o que você só está aguentando.\n\nMande para quem vive dizendo \"é assim mesmo\".\n\nO que na sua rotina você só está aguentando?\n\n#thoreau #walden #filosofia #reflexao #livros"
+  },
+  {
+    "id": "reel epicuro nada e suficiente",
+    "quando": "2026-12-17T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/epicuro nada e suficiente/reel.mp4",
+      "reels/epicuro nada e suficiente/capa.jpg"
+    ],
+    "legenda": "Epicuro: nada é suficiente para quem acha pouco o suficiente.\n\nPara Epicuro, a felicidade não estava em ter mais, mas em precisar de menos. Quem sempre move a linha de chegada (o próximo salário, o próximo celular, a próxima conquista) nunca chega.\n\nMande para quem sempre quer mais.\n\nO que, para você, já é suficiente?\n\n#epicuro #filosofia #epicurismo #pensamentos #reflexao"
+  },
+  {
+    "id": "post melville bartleby",
+    "quando": "2026-12-17T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/melville bartleby/slide_1.jpg",
+      "posts/melville bartleby/slide_2.jpg",
+      "posts/melville bartleby/slide_3.jpg",
+      "posts/melville bartleby/slide_4.jpg",
+      "posts/melville bartleby/slide_5.jpg",
+      "posts/melville bartleby/slide_6.jpg"
+    ],
+    "legenda": "Bartleby, o Escrivão: o conto de Melville sobre o \"prefiro não\".\n\nUm copista calado começa a responder \"eu preferiria não\" a tudo o que o chefe pede. Melville escreveu isso em 1853, mas parece falar de quem hoje vive esgotado: dizer não pode ser saúde, e dizer não a tudo pode ser um pedido de ajuda.\n\nArraste para ver o que o conto ensina sobre limites.\n\nMande para quem precisa aprender a dizer não.\n\nVocê tem dificuldade de dizer não?\n\n#bartleby #hermanmelville #literatura #livros #dicadeleitura"
+  },
+  {
+    "id": "reel shakespeare duvidas traidoras",
+    "quando": "2026-12-17T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/shakespeare duvidas traidoras/reel.mp4",
+      "reels/shakespeare duvidas traidoras/capa.jpg"
+    ],
+    "legenda": "Shakespeare: nossas dúvidas são traidoras.\n\nEm Medida por Medida, a frase empurra Isabela a tentar salvar o irmão em vez de desistir antes. A dúvida se disfarça de prudência, mas muitas vezes é só medo de errar, e o que não tentamos fica para sempre no \"e se?\".\n\nMande para quem tem medo de tentar.\n\nO que você deixou de tentar por medo?\n\n#shakespeare #literatura #frases #reflexao #livros"
+  },
+  {
+    "id": "story chamada shakespeare duvidas",
+    "quando": "2026-12-17T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada shakespeare duvidas/story.mp4"
+    ]
   }
 ]
