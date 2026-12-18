@@ -1,0 +1,10 @@
+{"slides": [
+ {"tipo": "capa", "rotulo": "Cervantes · Dom Quixote", "titulo": "Quantos gigantes você enfrentou que eram só moinhos de vento?", "subtitulo": "A cena mais famosa do livro fala de um erro que todo mundo comete."},
+ {"tipo": "citacao", "texto": "Olhe, vossa mercê, que aqueles que ali aparecem não são gigantes, mas moinhos de vento.", "autor": "Sancho Pança", "obra": "Dom Quixote, de Miguel de Cervantes"},
+ {"tipo": "texto", "titulo": "O que acontece", "corpo": "Dom Quixote vê trinta ou quarenta moinhos no campo e jura que são gigantes.\n\nSancho avisa. Ele não escuta, ataca a galope e uma pá do moinho o joga longe, com cavalo e tudo."},
+ {"tipo": "texto", "titulo": "O que Cervantes mostra", "corpo": "Quixote leu tantos romances de cavalaria que passou a ver o mundo pela história que já tinha na cabeça.\n\nEle não vê o que está ali. Vê o que espera ver."},
+ {"tipo": "texto", "titulo": "No dia a dia", "corpo": "A mensagem sem resposta vira desprezo.\n\nO chefe sério vira demissão.\n\nO comentário qualquer vira ataque.\n\nE a gente gasta energia brigando com gigantes que eram moinhos."},
+ {"tipo": "texto", "titulo": "O detalhe mais humano", "corpo": "Caído no chão, Quixote não admite o erro: diz que um feiticeiro transformou os gigantes em moinhos.\n\nÀs vezes é mais fácil inventar um inimigo do que aceitar que lemos a situação errado."},
+ {"tipo": "texto", "titulo": "Antes de atacar", "corpo": "Pergunte o que um Sancho diria:\n\n1. O que eu estou vendo de fato?\n\n2. O que eu estou imaginando?\n\n3. Tem alguém de fora que possa me dizer?"},
+ {"tipo": "fim", "texto": "Quem é o seu Sancho? Mande para essa pessoa."}
+]}

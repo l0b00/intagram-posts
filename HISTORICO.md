@@ -56,3 +56,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-17 | 12:30 | carrossel | melville bartleby | Herman Melville, Bartleby, o Escrivão | "Eu preferiria não": saber dizer não x o não a tudo como esgotamento |
 | 2026-12-17 | 18:00 | reel | shakespeare duvidas traidoras | Shakespeare, Medida por Medida (I, 4) | Nossas dúvidas são traidoras, perdemos o bem por medo de tentar (música: beethoven_sonata_ao_luar) |
 | 2026-12-17 | 21:00 | story | chamada shakespeare duvidas | Shakespeare | Chamada para o Reel das 18:00 |
+| 2026-12-18 | 07:30 | story | pergunta adiando perfeito | (pergunta) | O que você está adiando esperando ficar perfeito (resposta por DM; ligada ao Reel de Voltaire) |
+| 2026-12-18 | 08:00 | imagem | la rochefoucauld males alheios | La Rochefoucauld, Máximas (19) | Todos temos força para suportar os males alheios (conselho fácil, dor dos outros) |
+| 2026-12-18 | 10:00 | reel | voltaire melhor inimigo do bom | Voltaire, La Bégueule | O melhor é inimigo do bom (perfeccionismo; música: bach_goldberg_aria) |
+| 2026-12-18 | 12:30 | carrossel | cervantes dom quixote | Cervantes, Dom Quixote (I, 8) | Moinhos de vento: ver o que esperamos ver, inventar inimigos; quem é o seu Sancho |
+| 2026-12-18 | 18:00 | reel | kierkegaard vertigem da liberdade | Kierkegaard, O Conceito de Angústia | A angústia é a vertigem da liberdade (música: chopin_preludio_op28_15) |
+| 2026-12-18 | 21:00 | story | chamada kierkegaard vertigem | Kierkegaard | Chamada para o Reel das 18:00 |

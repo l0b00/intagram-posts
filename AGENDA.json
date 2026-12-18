@@ -488,5 +488,66 @@
     "midia": [
       "stories/chamada shakespeare duvidas/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta adiando perfeito",
+    "quando": "2026-12-18T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta adiando perfeito/story.mp4"
+    ]
+  },
+  {
+    "id": "post la rochefoucauld males alheios",
+    "quando": "2026-12-18T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/la rochefoucauld males alheios/slide_1.jpg"
+    ],
+    "legenda": "La Rochefoucauld, Máximas: a força que sobra para a dor dos outros.\n\nNo século 17, La Rochefoucauld escreveu frases curtas que desmontam a nossa vaidade. Esta é sobre como é fácil ser sereno e sábio quando o problema é do outro: \"isso passa\", \"não é para tanto\".\n\nQuando a dor é nossa, a filosofia some. Antes de dar conselho, vale lembrar disso.\n\nMande para quem sempre tem uma solução para o problema dos outros.\n\nQual conselho você dá fácil, mas tem dificuldade de seguir?\n\n#larochefoucauld #filosofia #maximas #reflexao #pensamentos"
+  },
+  {
+    "id": "reel voltaire melhor inimigo do bom",
+    "quando": "2026-12-18T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/voltaire melhor inimigo do bom/reel.mp4",
+      "reels/voltaire melhor inimigo do bom/capa.jpg"
+    ],
+    "legenda": "Voltaire: o melhor é inimigo do bom.\n\nVoltaire repetiu um velho provérbio italiano num conto em versos de 1772. A ideia: quem só aceita o perfeito acaba estragando o que já estava bom, ou nunca termina nada. O projeto que nunca sai da gaveta, a mensagem reescrita dez vezes, o \"vou começar quando estiver pronto\".\n\nMande para quem nunca termina nada.\n\nO que você deixou de entregar por querer que ficasse perfeito?\n\n#voltaire #filosofia #perfeccionismo #frases #reflexao"
+  },
+  {
+    "id": "post cervantes dom quixote",
+    "quando": "2026-12-18T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/cervantes dom quixote/slide_1.jpg",
+      "posts/cervantes dom quixote/slide_2.jpg",
+      "posts/cervantes dom quixote/slide_3.jpg",
+      "posts/cervantes dom quixote/slide_4.jpg",
+      "posts/cervantes dom quixote/slide_5.jpg",
+      "posts/cervantes dom quixote/slide_6.jpg",
+      "posts/cervantes dom quixote/slide_7.jpg",
+      "posts/cervantes dom quixote/slide_8.jpg"
+    ],
+    "legenda": "Dom Quixote: os gigantes que eram moinhos de vento.\n\nNa cena mais famosa de Cervantes, Quixote ataca moinhos achando que são gigantes, e depois de cair ainda culpa um feiticeiro. Fazemos o mesmo quando transformamos uma mensagem sem resposta em desprezo ou uma cara séria em ameaça: vemos o que esperamos ver.\n\nArraste para ver as 3 perguntas antes de atacar um \"gigante\".\n\nMande para o seu Sancho, quem te traz de volta para a realidade.\n\nQual foi o último moinho que você achou que era gigante?\n\n#domquixote #cervantes #literatura #livros #classicos"
+  },
+  {
+    "id": "reel kierkegaard vertigem da liberdade",
+    "quando": "2026-12-18T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/kierkegaard vertigem da liberdade/reel.mp4",
+      "reels/kierkegaard vertigem da liberdade/capa.jpg"
+    ],
+    "legenda": "Kierkegaard: a angústia é a vertigem da liberdade.\n\nPara Kierkegaard, a angústia aparece justamente quando podemos escolher. Como quem olha do alto e sente tontura, o aperto antes de mudar de emprego, terminar algo ou começar de novo não prova que é a escolha errada: mostra que a escolha é sua.\n\nMande para quem trava nas decisões.\n\nQual decisão está te dando essa vertigem agora?\n\n#kierkegaard #filosofia #existencialismo #ansiedade #reflexao"
+  },
+  {
+    "id": "story chamada kierkegaard vertigem",
+    "quando": "2026-12-18T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada kierkegaard vertigem/story.mp4"
+    ]
   }
 ]
