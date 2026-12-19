@@ -62,3 +62,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-18 | 12:30 | carrossel | cervantes dom quixote | Cervantes, Dom Quixote (I, 8) | Moinhos de vento: ver o que esperamos ver, inventar inimigos; quem é o seu Sancho |
 | 2026-12-18 | 18:00 | reel | kierkegaard vertigem da liberdade | Kierkegaard, O Conceito de Angústia | A angústia é a vertigem da liberdade (música: chopin_preludio_op28_15) |
 | 2026-12-18 | 21:00 | story | chamada kierkegaard vertigem | Kierkegaard | Chamada para o Reel das 18:00 |
+| 2026-12-19 | 07:30 | story | pergunta mudou de opiniao | (pergunta) | Você já mudou totalmente de opinião sobre alguém (resposta por DM; ligada ao carrossel de Austen) |
+| 2026-12-19 | 08:00 | imagem | fernando pessoa tudo vale a pena | Fernando Pessoa, Mensagem ("Mar Português") | Tudo vale a pena se a alma não é pequena (o preço de um sonho) |
+| 2026-12-19 | 10:00 | reel | spinoza excelente e raro | Spinoza, Ética (V, final) | Tudo o que é excelente é tão difícil quanto raro (desistir pelo difícil; música: bach_preludio_bwv846) |
+| 2026-12-19 | 12:30 | carrossel | jane austen orgulho e preconceito | Jane Austen, Orgulho e Preconceito | Primeiras impressões: orgulho ferido vira preconceito; "até este momento eu não me conhecia" |
+| 2026-12-19 | 18:00 | reel | lao tse conhecer a si mesmo | Lao-Tsé, Tao Te Ching (33) | Conhecer os outros é inteligência, conhecer a si mesmo é iluminação (música: satie_gymnopedie_1) |
+| 2026-12-19 | 21:00 | story | chamada lao tse | Lao-Tsé | Chamada para o Reel das 18:00 |

@@ -549,5 +549,66 @@
     "midia": [
       "stories/chamada kierkegaard vertigem/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta mudou de opiniao",
+    "quando": "2026-12-19T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta mudou de opiniao/story.mp4"
+    ]
+  },
+  {
+    "id": "post fernando pessoa tudo vale a pena",
+    "quando": "2026-12-19T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/fernando pessoa tudo vale a pena/slide_1.jpg"
+    ],
+    "legenda": "Fernando Pessoa: tudo vale a pena se a alma não é pequena.\n\nOs versos são de \"Mar Português\", no livro Mensagem (1934). Pessoa fala das navegações e do preço que custaram, as mães que choraram e as noivas que ficaram sem casar, e pergunta se valeu. A resposta não está no resultado, mas no tamanho do que move a gente.\n\nVale para a faculdade feita à noite, a mudança de cidade, o recomeço depois dos 40: o esforço pesa menos quando o motivo é grande.\n\nMande para quem está pagando um preço alto por um sonho.\n\nO que na sua vida custou caro, mas valeu a pena?\n\n#fernandopessoa #poesia #literaturaportuguesa #livros #reflexao"
+  },
+  {
+    "id": "reel spinoza excelente e raro",
+    "quando": "2026-12-19T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/spinoza excelente e raro/reel.mp4",
+      "reels/spinoza excelente e raro/capa.jpg"
+    ],
+    "legenda": "Spinoza: tudo o que é excelente é tão difícil quanto raro.\n\nÉ a última frase da Ética, livro em que Spinoza trabalhou por mais de uma década. Ele admite que o caminho que descreveu é árduo, e diz que é justamente por isso que poucos chegam lá. Vale para aprender um idioma, mudar um hábito ou terminar um projeto: a dificuldade não prova que você está no caminho errado.\n\nMande para quem pensa em desistir.\n\nO que você quase largou por ser difícil demais?\n\n#spinoza #filosofia #disciplina #frases #reflexao"
+  },
+  {
+    "id": "post jane austen orgulho e preconceito",
+    "quando": "2026-12-19T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/jane austen orgulho e preconceito/slide_1.jpg",
+      "posts/jane austen orgulho e preconceito/slide_2.jpg",
+      "posts/jane austen orgulho e preconceito/slide_3.jpg",
+      "posts/jane austen orgulho e preconceito/slide_4.jpg",
+      "posts/jane austen orgulho e preconceito/slide_5.jpg",
+      "posts/jane austen orgulho e preconceito/slide_6.jpg",
+      "posts/jane austen orgulho e preconceito/slide_7.jpg",
+      "posts/jane austen orgulho e preconceito/slide_8.jpg"
+    ],
+    "legenda": "Orgulho e Preconceito: o perigo da primeira impressão.\n\nJane Austen quase chamou o livro de \"Primeiras Impressões\". Elizabeth ouve Darcy desdenhar dela num baile e, a partir dali, só enxerga o que confirma a raiva. Fazemos o mesmo com o colega que pareceu arrogante ou com o parente que já rotulamos de difícil.\n\nArraste para ver as 3 perguntas antes de fechar uma opinião sobre alguém.\n\nSalve para reler antes de julgar alguém. E mande para quem você julgou errado no começo.\n\nVocê já mudou completamente de opinião sobre alguém?\n\n#orgulhoepreconceito #janeausten #literatura #livros #classicos"
+  },
+  {
+    "id": "reel lao tse conhecer a si mesmo",
+    "quando": "2026-12-19T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/lao tse conhecer a si mesmo/reel.mp4",
+      "reels/lao tse conhecer a si mesmo/capa.jpg"
+    ],
+    "legenda": "Lao-Tsé: conhecer a si mesmo é iluminação.\n\nNo Tao Te Ching, Lao-Tsé separa dois saberes: entender os outros é inteligência; entender a si mesmo é iluminação. A gente sabe explicar o comportamento de todo mundo, mas trava quando a pergunta é \"por que eu reajo assim?\".\n\nMande para quem precisa se ouvir.\n\nO que você descobriu sobre si mesmo este ano?\n\n#laotse #taoteching #filosofia #autoconhecimento #frases"
+  },
+  {
+    "id": "story chamada lao tse",
+    "quando": "2026-12-19T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada lao tse/story.mp4"
+    ]
   }
 ]
