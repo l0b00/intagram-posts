@@ -610,5 +610,65 @@
     "midia": [
       "stories/chamada lao tse/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta livro de 2026",
+    "quando": "2026-12-20T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta livro de 2026/story.mp4"
+    ]
+  },
+  {
+    "id": "post schopenhauer agua do mar",
+    "quando": "2026-12-20T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/schopenhauer agua do mar/slide_1.jpg"
+    ],
+    "legenda": "Schopenhauer: a riqueza é como a água do mar.\n\nNos Aforismos para a Sabedoria de Vida, ele compara o dinheiro à água salgada: quanto mais se bebe, mais sede se tem. Cada aumento vira o novo normal e o desejo anda sempre um passo à frente. É o salário que melhorou e mesmo assim não sobra, o celular novo que em um mês já parece velho.\n\nMande para quem diz que vai ser feliz quando ganhar mais.\n\nO que você já desejou muito e, quando conseguiu, perdeu a graça?\n\n#schopenhauer #filosofia #dinheiro #frases #reflexao"
+  },
+  {
+    "id": "reel seneca enquanto adiamos",
+    "quando": "2026-12-20T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/seneca enquanto adiamos/reel.mp4",
+      "reels/seneca enquanto adiamos/capa.jpg"
+    ],
+    "legenda": "Sêneca: enquanto adiamos, a vida passa.\n\nÉ da primeira das Cartas a Lucílio. Sêneca diz que o tempo é a única coisa realmente nossa, e mesmo assim deixamos que escorra entre um \"depois eu vejo\" e outro. No fim de dezembro, quase tudo vira promessa para janeiro: a conversa difícil, o livro parado, o exame marcado.\n\nMande para quem vive adiando.\n\nO que você vai parar de deixar para depois?\n\n#seneca #estoicismo #procrastinacao #filosofia #frases"
+  },
+  {
+    "id": "post o pequeno principe cativar",
+    "quando": "2026-12-20T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/o pequeno principe cativar/slide_1.jpg",
+      "posts/o pequeno principe cativar/slide_2.jpg",
+      "posts/o pequeno principe cativar/slide_3.jpg",
+      "posts/o pequeno principe cativar/slide_4.jpg",
+      "posts/o pequeno principe cativar/slide_5.jpg",
+      "posts/o pequeno principe cativar/slide_6.jpg",
+      "posts/o pequeno principe cativar/slide_7.jpg"
+    ],
+    "legenda": "O Pequeno Príncipe: o que torna alguém único para você.\n\nNo livro de Saint-Exupéry, o príncipe descobre um jardim com cinco mil rosas iguais à sua e chora. A raposa explica: a rosa dele é especial pelo tempo que ele dedicou a ela. Amizade e amor não nascem de alguém ser perfeito, mas do cuidado que a gente dá.\n\nArraste para ver as 3 perguntas para fazer neste fim de ano.\n\nEnvie para alguém que é a sua rosa.\n\nQuem foi a pessoa a quem você mais dedicou tempo em 2026?\n\n#opequenoprincipe #saintexupery #literatura #livros #amizade"
+  },
+  {
+    "id": "reel dostoievski beleza salvara",
+    "quando": "2026-12-20T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/dostoievski beleza salvara/reel.mp4",
+      "reels/dostoievski beleza salvara/capa.jpg"
+    ],
+    "legenda": "Dostoiévski: a beleza salvará o mundo.\n\nEm O Idiota, a frase é atribuída ao príncipe Míchkin, o homem bom demais para o mundo em que vive. Não se trata de aparência, mas da bondade, da compaixão e da arte que ainda nos tocam mesmo depois de muita decepção. Num dia pesado, às vezes é uma música, um gesto ou uma página que nos devolve o fôlego.\n\nMande para quem perdeu a esperança.\n\nQue coisa bonita te salvou de um dia ruim?\n\n#dostoievski #oidiota #literaturarussa #frases #livros"
+  },
+  {
+    "id": "story chamada dostoievski beleza",
+    "quando": "2026-12-20T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada dostoievski beleza/story.mp4"
+    ]
   }
 ]

@@ -68,3 +68,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-19 | 12:30 | carrossel | jane austen orgulho e preconceito | Jane Austen, Orgulho e Preconceito | Primeiras impressões: orgulho ferido vira preconceito; "até este momento eu não me conhecia" |
 | 2026-12-19 | 18:00 | reel | lao tse conhecer a si mesmo | Lao-Tsé, Tao Te Ching (33) | Conhecer os outros é inteligência, conhecer a si mesmo é iluminação (música: satie_gymnopedie_1) |
 | 2026-12-19 | 21:00 | story | chamada lao tse | Lao-Tsé | Chamada para o Reel das 18:00 |
+| 2026-12-20 | 07:30 | story | pergunta livro de 2026 | (pergunta) | Qual livro marcou o seu 2026 (resposta por DM) |
+| 2026-12-20 | 08:00 | imagem | schopenhauer agua do mar | Schopenhauer, Aforismos para a Sabedoria de Vida | A riqueza é como a água do mar: quanto mais se bebe, mais sede |
+| 2026-12-20 | 10:00 | reel | seneca enquanto adiamos | Sêneca, Cartas a Lucílio (1) | Enquanto adiamos, a vida passa (promessas para janeiro; música: beethoven_sonata_ao_luar) |
+| 2026-12-20 | 12:30 | carrossel | o pequeno principe cativar | Saint-Exupéry, O Pequeno Príncipe | A raposa e a rosa: o tempo dedicado é o que torna alguém único (fim de ano) |
+| 2026-12-20 | 18:00 | reel | dostoievski beleza salvara | Dostoiévski, O Idiota | A beleza salvará o mundo (música: chopin_noturno_op9_2) |
+| 2026-12-20 | 21:00 | story | chamada dostoievski beleza | Dostoiévski | Chamada para o Reel das 18:00 |
