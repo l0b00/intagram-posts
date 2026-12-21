@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Dickens · Um Conto de Natal",
+   "titulo": "Que corrente você está arrastando?",
+   "subtitulo": "O aviso de um fantasma para quem vive só para o trabalho."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Uso a corrente que forjei em vida. Eu a fiz elo por elo, metro por metro.",
+   "autor": "O fantasma de Marley",
+   "obra": "Um Conto de Natal, de Charles Dickens"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que acontece",
+   "corpo": "Na véspera de Natal, o avarento Scrooge recebe a visita de Marley, seu sócio, morto há sete anos.\n\nEle arrasta uma corrente feita de cofres, chaves, cadeados e livros de contas: tudo o que ocupou a sua vida."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O susto de Scrooge",
+   "corpo": "Scrooge tenta consolar o amigo: você sempre foi bom nos negócios.\n\nMarley se desespera. O negócio dele, diz, deveria ter sido a humanidade: a caridade, a compaixão, o bem comum."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Ninguém forja uma corrente de uma vez. É um elo por dia.\n\nO jantar respondendo mensagem do trabalho. A visita que ficou para o mês que vem. A ligação que você ia retornar."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Antes do Natal",
+   "corpo": "1. Qual elo você repetiu mais neste ano?\n\n2. Quem ficou esperando enquanto isso?\n\n3. O que dá para fazer por essa pessoa ainda nesta semana?"
+  },
+  {
+   "tipo": "fim",
+   "texto": "Scrooge mudou em uma noite.\n\nEnvie para quem precisa largar o trabalho e ir para casa."
+  }
+ ]
+}

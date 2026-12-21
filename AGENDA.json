@@ -670,5 +670,65 @@
     "midia": [
       "stories/chamada dostoievski beleza/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta livro de natal",
+    "quando": "2026-12-21T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta livro de natal/story.mp4"
+    ]
+  },
+  {
+    "id": "post virginia woolf jantar bem",
+    "quando": "2026-12-21T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/virginia woolf jantar bem/slide_1.jpg"
+    ],
+    "legenda": "Virginia Woolf: ninguém pensa bem de barriga vazia.\n\nEm Um Teto Todo Seu, ela compara o almoço farto de uma faculdade de homens com o jantar pobre de uma faculdade de mulheres. A conclusão é bem concreta: ideias, afeto e descanso dependem do corpo e das condições de vida. Vale para o dia em que você pula o almoço, trabalha até tarde e depois se cobra por estar sem paciência e sem foco.\n\nMande para quem vive esquecendo de comer direito.\n\nQual refeição sempre melhora o seu dia?\n\n#virginiawoolf #umtetotodoseu #literatura #livros #frases"
+  },
+  {
+    "id": "reel marco aurelio se nao e verdade",
+    "quando": "2026-12-21T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/marco aurelio se nao e verdade/reel.mp4",
+      "reels/marco aurelio se nao e verdade/capa.jpg"
+    ],
+    "legenda": "Estoicismo: o filtro de Marco Aurélio para antes de falar.\n\nEle era imperador de Roma e anotava lembretes para si mesmo, que viraram as Meditações. Este é um dos mais curtos: se não é certo, não faça; se não é verdade, não diga. Serve para o áudio que você está prestes a encaminhar, para o comentário sobre quem não está na sala e para a promessa que você já sabe que não vai cumprir.\n\nMande para quem odeia fofoca.\n\nO que é mais difícil para você: não fazer ou não dizer?\n\n#marcoaurelio #estoicismo #meditacoes #filosofia #frases"
+  },
+  {
+    "id": "post dickens um conto de natal",
+    "quando": "2026-12-21T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/dickens um conto de natal/slide_1.jpg",
+      "posts/dickens um conto de natal/slide_2.jpg",
+      "posts/dickens um conto de natal/slide_3.jpg",
+      "posts/dickens um conto de natal/slide_4.jpg",
+      "posts/dickens um conto de natal/slide_5.jpg",
+      "posts/dickens um conto de natal/slide_6.jpg",
+      "posts/dickens um conto de natal/slide_7.jpg"
+    ],
+    "legenda": "Um Conto de Natal, de Charles Dickens: a corrente que a gente faz sem perceber.\n\nAntes dos três espíritos, Scrooge recebe a visita do sócio morto, preso a uma corrente de cofres e livros de contas. Marley explica que ele mesmo a fez, elo por elo. Com a gente também é assim: um jantar no celular, uma visita adiada, uma ligação que ficou para depois.\n\nArraste para ver as 3 perguntas para responder antes do Natal.\n\nEnvie para quem precisa largar o trabalho e ir para casa.\n\nQual elo você quer quebrar ainda neste ano?\n\n#charlesdickens #umcontodenatal #natal #literatura #livros"
+  },
+  {
+    "id": "reel camoes amor e fogo",
+    "quando": "2026-12-21T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/camoes amor e fogo/reel.mp4",
+      "reels/camoes amor e fogo/capa.jpg"
+    ],
+    "legenda": "Camões: amor é fogo que arde sem se ver.\n\nO soneto tenta definir o amor e só consegue se contradizer: um fogo invisível, uma ferida que dói e não se sente. É essa a ideia. Quem já amou sabe que dá para sentir saudade de quem está do lado, ficar feliz e com medo ao mesmo tempo, e não saber explicar nada disso para os amigos.\n\nMande para quem você ama.\n\nComo você explicaria o amor em uma frase?\n\n#camoes #poesia #amor #literaturaportuguesa #frases"
+  },
+  {
+    "id": "story chamada camoes amor",
+    "quando": "2026-12-21T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada camoes amor/story.mp4"
+    ]
   }
 ]

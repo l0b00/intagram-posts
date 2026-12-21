@@ -74,3 +74,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-20 | 12:30 | carrossel | o pequeno principe cativar | Saint-Exupéry, O Pequeno Príncipe | A raposa e a rosa: o tempo dedicado é o que torna alguém único (fim de ano) |
 | 2026-12-20 | 18:00 | reel | dostoievski beleza salvara | Dostoiévski, O Idiota | A beleza salvará o mundo (música: chopin_noturno_op9_2) |
 | 2026-12-20 | 21:00 | story | chamada dostoievski beleza | Dostoiévski | Chamada para o Reel das 18:00 |
+| 2026-12-21 | 07:30 | story | pergunta livro de natal | (pergunta) | Que livro você queria ganhar neste Natal (resposta por DM) |
+| 2026-12-21 | 08:00 | imagem | virginia woolf jantar bem | Virginia Woolf, Um Teto Todo Seu | Não se pode pensar, amar e dormir bem se não se jantou bem |
+| 2026-12-21 | 10:00 | reel | marco aurelio se nao e verdade | Marco Aurélio, Meditações (12.17) | Se não é certo, não faça; se não é verdade, não diga (música: bach_goldberg_aria) |
+| 2026-12-21 | 12:30 | carrossel | dickens um conto de natal | Charles Dickens, Um Conto de Natal | A corrente de Marley: forjada elo por elo, trabalho x pessoas (Natal) |
+| 2026-12-21 | 18:00 | reel | camoes amor e fogo | Camões, Sonetos | Amor é fogo que arde sem se ver (música: satie_gymnopedie_2_violao) |
+| 2026-12-21 | 21:00 | story | chamada camoes amor | Camões | Chamada para o Reel das 18:00 |
