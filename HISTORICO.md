@@ -80,3 +80,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-21 | 12:30 | carrossel | dickens um conto de natal | Charles Dickens, Um Conto de Natal | A corrente de Marley: forjada elo por elo, trabalho x pessoas (Natal) |
 | 2026-12-21 | 18:00 | reel | camoes amor e fogo | Camões, Sonetos | Amor é fogo que arde sem se ver (música: satie_gymnopedie_2_violao) |
 | 2026-12-21 | 21:00 | story | chamada camoes amor | Camões | Chamada para o Reel das 18:00 |
+| 2026-12-22 | 07:30 | story | voce sabia frankenstein | Mary Shelley, Frankenstein | Você sabia: tinha 18 anos quando começou o livro, numa aposta de histórias de terror (chamada para o carrossel; música: chopin_noturno_op9_2) |
+| 2026-12-22 | 08:00 | imagem | pascal ficar quieto num quarto | Pascal, Pensamentos | Toda a infelicidade dos homens vem de não saber ficar quieto num quarto (descanso nas férias) |
+| 2026-12-22 | 10:00 | reel | nietzsche caos estrela dancante | Nietzsche, Assim Falou Zaratustra (Prólogo, 5) | É preciso ter caos dentro de si para dar à luz uma estrela dançante (música: beethoven_sonata_ao_luar) |
+| 2026-12-22 | 12:30 | carrossel | mary shelley frankenstein | Mary Shelley, Frankenstein | Frankenstein não é o monstro: abandono e rejeição criam o monstro; "a miséria fez de mim um demônio" |
+| 2026-12-22 | 18:00 | reel | confucio errar e nao corrigir | Confúcio, Analectos (15.30) | Errar e não corrigir, isso sim é errar (balanço do ano; música: bach_preludio_bwv846) |
+| 2026-12-22 | 21:00 | story | chamada confucio errar | Confúcio | Chamada para o Reel das 18:00 |

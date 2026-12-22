@@ -730,5 +730,65 @@
     "midia": [
       "stories/chamada camoes amor/story.mp4"
     ]
+  },
+  {
+    "id": "story voce sabia frankenstein",
+    "quando": "2026-12-22T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/voce sabia frankenstein/story.mp4"
+    ]
+  },
+  {
+    "id": "post pascal ficar quieto num quarto",
+    "quando": "2026-12-22T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/pascal ficar quieto num quarto/slide_1.jpg"
+    ],
+    "legenda": "Pascal: por que é tão difícil ficar parado?\n\nNos Pensamentos, Pascal observa que corremos atrás de distração, jogo e agitação para não ficar a sós com nós mesmos. Ele escreveu isso no século 17, sem celular. Pense nos primeiros dias de folga do fim de ano: a gente arruma o que fazer, rola a tela, liga a TV, tudo para não ficar um minuto em silêncio com os próprios pensamentos.\n\nMande para quem não consegue descansar nem nas férias.\n\nQuanto tempo você consegue ficar sem fazer nada?\n\n#pascal #filosofia #pensamentos #descanso #frases"
+  },
+  {
+    "id": "reel nietzsche caos estrela dancante",
+    "quando": "2026-12-22T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/nietzsche caos estrela dancante/reel.mp4",
+      "reels/nietzsche caos estrela dancante/capa.jpg"
+    ],
+    "legenda": "Nietzsche: o caos que vem antes de algo novo.\n\nNo prólogo de Assim Falou Zaratustra, a frase é um alerta: quem perdeu todo o caos por dentro já não cria nada. Fase confusa, planos desfeitos e dúvida sobre o próximo ano não são sinal de fracasso. Muitas vezes é o material de que algo novo vai ser feito.\n\nMande para quem está numa fase bagunçada.\n\nO que está em caos na sua vida agora?\n\n#nietzsche #assimfalouzaratustra #filosofia #frases"
+  },
+  {
+    "id": "post mary shelley frankenstein",
+    "quando": "2026-12-22T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/mary shelley frankenstein/slide_1.jpg",
+      "posts/mary shelley frankenstein/slide_2.jpg",
+      "posts/mary shelley frankenstein/slide_3.jpg",
+      "posts/mary shelley frankenstein/slide_4.jpg",
+      "posts/mary shelley frankenstein/slide_5.jpg",
+      "posts/mary shelley frankenstein/slide_6.jpg",
+      "posts/mary shelley frankenstein/slide_7.jpg"
+    ],
+    "legenda": "Frankenstein, de Mary Shelley: o monstro não é quem você pensa.\n\nFrankenstein é o nome do cientista, não da criatura. Ele dá vida a um ser e foge na mesma noite. A criatura aprende a falar sozinha, tenta se aproximar e só recebe gritos e pancadas. A crueldade vem depois do abandono, e isso vale para muita gente à nossa volta.\n\nArraste para ver como nasce um monstro.\n\nSalve e envie para quem ainda acha que Frankenstein é o monstro.\n\nQuem é o verdadeiro monstro do livro?\n\n#frankenstein #maryshelley #classicos #literatura #livros"
+  },
+  {
+    "id": "reel confucio errar e nao corrigir",
+    "quando": "2026-12-22T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/confucio errar e nao corrigir/reel.mp4",
+      "reels/confucio errar e nao corrigir/capa.jpg"
+    ],
+    "legenda": "Confúcio: o erro de verdade não é o que você pensa.\n\nNos Analectos, Confúcio tira o peso do erro em si: todo mundo erra. O que vira problema é perceber e continuar igual. No balanço do fim de ano, isso muda a pergunta: em vez de quantas vezes você errou, o que você já ajustou depois de errar.\n\nMande para quem tem medo de errar.\n\nQual erro deste ano você já corrigiu?\n\n#confucio #analectos #filosofia #frases"
+  },
+  {
+    "id": "story chamada confucio errar",
+    "quando": "2026-12-22T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada confucio errar/story.mp4"
+    ]
   }
 ]

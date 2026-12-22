@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "beethoven_sonata_ao_luar",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "Sua vida está\numa bagunça?",
+   "texto": "É preciso ter ainda um caos dentro de si para dar à luz uma estrela dançante.",
+   "autor": "Friedrich Nietzsche",
+   "obra": "Assim Falou Zaratustra",
+   "fim": "Mande para quem está no caos."
+  }
+ ]
+}

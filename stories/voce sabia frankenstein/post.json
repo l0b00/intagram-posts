@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "musica": "chopin_noturno_op9_2",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Você sabia?",
+   "texto": "Mary Shelley tinha 18 anos quando começou Frankenstein.",
+   "autor": "Mary Shelley",
+   "obra": "Frankenstein (1818)",
+   "apoio": "Nasceu de uma aposta de histórias de terror. Às 12:30, no feed."
+  }
+ ]
+}

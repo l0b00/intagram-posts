@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Mary Shelley · Frankenstein",
+   "titulo": "Frankenstein não é o monstro.",
+   "subtitulo": "E o livro pergunta quem foi, de verdade."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Eu era bondoso e bom; a miséria fez de mim um demônio. Faça-me feliz, e voltarei a ser virtuoso.",
+   "autor": "A criatura",
+   "obra": "Frankenstein, de Mary Shelley"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que acontece",
+   "corpo": "Victor Frankenstein é o cientista. A criatura que ele monta nem nome tem.\n\nNa noite em que ela abre os olhos, Victor sente nojo e foge. Deixa sozinho um ser que acabou de nascer."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Como nasce um monstro",
+   "corpo": "Escondida, a criatura aprende a falar e a ler observando uma família por uma fresta na parede.\n\nQuando enfim se mostra, esperando carinho, recebe gritos e pancadas. A violência vem depois da rejeição."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Ninguém vira o pior de si do nada.\n\nO colega que ficou amargo depois de ser ignorado. O filho que desistiu de contar as coisas. Às vezes o que chamamos de caráter ruim é abandono acumulado."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Para pensar",
+   "corpo": "Mary Shelley tinha 18 anos quando começou o livro, em 1816, num desafio de histórias de terror entre amigos.\n\nO terror que ficou não é o do laboratório. É o de quem cria algo e se recusa a cuidar."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Quem você deixou de olhar com cuidado?\n\nSalve e envie para quem ama um clássico de terror."
+  }
+ ]
+}
