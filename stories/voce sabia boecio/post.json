@@ -1,0 +1,14 @@
+{
+ "formato": "story",
+ "musica": "bach_goldberg_aria",
+ "slides": [
+  {
+   "tipo": "story",
+   "rotulo": "Você sabia?",
+   "texto": "Boécio escreveu seu livro mais famoso na prisão, esperando a execução.",
+   "autor": "Boécio",
+   "obra": "A Consolação da Filosofia (c. 524)",
+   "apoio": "Foi um dos livros mais lidos da Idade Média. Às 12:30, no feed."
+  }
+ ]
+}

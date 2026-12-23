@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Boécio · A Consolação da Filosofia",
+   "titulo": "O livro escrito na prisão, à espera da morte.",
+   "subtitulo": "E o que ele ensina sobre perder tudo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quem era Boécio",
+   "corpo": "Em 523, Boécio era um dos homens mais poderosos de Roma. Acusado de traição, perdeu o cargo, os bens e a liberdade.\n\nNa cela, esperando a execução, escreveu um diálogo com a própria Filosofia."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Este é o jogo que jogo sem parar: giro a roda e me alegro em pôr embaixo o que estava em cima, e em cima o que estava embaixo.",
+   "autor": "A Fortuna",
+   "obra": "A Consolação da Filosofia, de Boécio (II)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A ideia",
+   "corpo": "Cargo, dinheiro, elogio e saúde vêm e vão como a roda gira. Nunca foram nossos de verdade.\n\nQuem apoia a vida inteira no que a roda dá, cai junto quando ela vira."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "A demissão, o fim de um namoro, o ano que não saiu como o planejado.\n\nBoécio não diz que isso não dói. Diz para separar o que te tiraram do que ninguém tira: o caráter, o que você sabe, o jeito como escolhe responder."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Nada é miserável, a não ser quando assim o julgas.",
+   "autor": "Boécio",
+   "obra": "A Consolação da Filosofia (II)"
+  },
+  {
+   "tipo": "fim",
+   "texto": "O que a roda não te tirou este ano?\n\nSalve e envie para quem teve um ano difícil."
+  }
+ ]
+}

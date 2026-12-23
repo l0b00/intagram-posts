@@ -790,5 +790,65 @@
     "midia": [
       "stories/chamada confucio errar/story.mp4"
     ]
+  },
+  {
+    "id": "story voce sabia boecio",
+    "quando": "2026-12-23T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/voce sabia boecio/story.mp4"
+    ]
+  },
+  {
+    "id": "post proust ter outros olhos",
+    "quando": "2026-12-23T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/proust ter outros olhos/slide_1.jpg"
+    ],
+    "legenda": "Proust: a viagem que não precisa de passagem.\n\nEm Em Busca do Tempo Perdido, Proust sugere que mudar de lugar adianta pouco se a gente continua olhando do mesmo jeito. Nas férias de fim de ano, muita gente espera que a viagem resolva o cansaço. Às vezes o que falta é ver com outros olhos a cidade, a casa e as pessoas de sempre.\n\nMande para quem acha que só uma viagem vai resolver.\n\nO que você passou a ver diferente este ano?\n\n#proust #embuscadotempoperdido #literatura #frasesdelivros"
+  },
+  {
+    "id": "reel cicero jardim e biblioteca",
+    "quando": "2026-12-23T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/cicero jardim e biblioteca/reel.mp4",
+      "reels/cicero jardim e biblioteca/capa.jpg"
+    ],
+    "legenda": "Cícero: do que a gente precisa, afinal?\n\nNuma carta ao amigo Varrão, Cícero resume a vida boa em duas coisas: um jardim e uma biblioteca. Um lugar para respirar e livros para pensar. Na correria das compras de Natal, vale lembrar que o essencial costuma ser simples e barato.\n\nMande para quem vive entre livros.\n\nO que não pode faltar na sua vida?\n\n#cicero #filosofia #livros #leitura #frases"
+  },
+  {
+    "id": "post boecio a roda da fortuna",
+    "quando": "2026-12-23T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/boecio a roda da fortuna/slide_1.jpg",
+      "posts/boecio a roda da fortuna/slide_2.jpg",
+      "posts/boecio a roda da fortuna/slide_3.jpg",
+      "posts/boecio a roda da fortuna/slide_4.jpg",
+      "posts/boecio a roda da fortuna/slide_5.jpg",
+      "posts/boecio a roda da fortuna/slide_6.jpg",
+      "posts/boecio a roda da fortuna/slide_7.jpg"
+    ],
+    "legenda": "Boécio: o livro escrito na prisão, à espera da morte.\n\nEm A Consolação da Filosofia, Boécio perdeu cargo, bens e liberdade, e escreveu sobre a roda da Fortuna: o que ela dá, ela tira. A lição serve para qualquer ano difícil: separar o que te tiraram do que ninguém pode tirar.\n\nArraste para ver a ideia completa.\n\nSalve para reler quando a roda girar, e envie para quem teve um ano difícil.\n\nO que a roda não te tirou em 2026?\n\n#boecio #consolacaodafilosofia #filosofia #estoicismo #livros"
+  },
+  {
+    "id": "reel tolstoi paciencia e tempo",
+    "quando": "2026-12-23T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/tolstoi paciencia e tempo/reel.mp4",
+      "reels/tolstoi paciencia e tempo/capa.jpg"
+    ],
+    "legenda": "Tolstói: os dois guerreiros mais fortes.\n\nEm Guerra e Paz, o general Kutúzov vence Napoleão esperando, não atacando. Paciência e tempo fazem o que a pressa não consegue. Vale para a meta de ano novo, para a carreira e para quem ainda não vê resultado no que começou.\n\nMande para quem quer tudo para ontem.\n\nNo que você está precisando de paciência?\n\n#tolstoi #guerraepaz #literatura #frases #paciencia"
+  },
+  {
+    "id": "story chamada tolstoi paciencia",
+    "quando": "2026-12-23T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada tolstoi paciencia/story.mp4"
+    ]
   }
 ]

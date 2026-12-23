@@ -86,3 +86,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-22 | 12:30 | carrossel | mary shelley frankenstein | Mary Shelley, Frankenstein | Frankenstein não é o monstro: abandono e rejeição criam o monstro; "a miséria fez de mim um demônio" |
 | 2026-12-22 | 18:00 | reel | confucio errar e nao corrigir | Confúcio, Analectos (15.30) | Errar e não corrigir, isso sim é errar (balanço do ano; música: bach_preludio_bwv846) |
 | 2026-12-22 | 21:00 | story | chamada confucio errar | Confúcio | Chamada para o Reel das 18:00 |
+| 2026-12-23 | 07:30 | story | voce sabia boecio | Boécio, A Consolação da Filosofia | Você sabia: escreveu o livro na prisão, esperando a execução (chamada para o carrossel; música: bach_goldberg_aria) |
+| 2026-12-23 | 08:00 | imagem | proust ter outros olhos | Proust, Em Busca do Tempo Perdido (A Prisioneira) | A única viagem verdadeira é ter outros olhos (férias de fim de ano) |
+| 2026-12-23 | 10:00 | reel | cicero jardim e biblioteca | Cícero, Cartas aos Familiares (IX, 4) | Se tiveres um jardim junto à biblioteca, nada te faltará (música: schumann_traumerei) |
+| 2026-12-23 | 12:30 | carrossel | boecio a roda da fortuna | Boécio, A Consolação da Filosofia (II) | A roda da Fortuna: o que ela dá, ela tira; "nada é miserável a não ser quando assim o julgas" (ano difícil) |
+| 2026-12-23 | 18:00 | reel | tolstoi paciencia e tempo | Tolstói, Guerra e Paz | Os dois guerreiros mais fortes: a paciência e o tempo (música: chopin_preludio_op28_15) |
+| 2026-12-23 | 21:00 | story | chamada tolstoi paciencia | Tolstói | Chamada para o Reel das 18:00 |
