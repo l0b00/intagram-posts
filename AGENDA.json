@@ -850,5 +850,65 @@
     "midia": [
       "stories/chamada tolstoi paciencia/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta tradicao de natal",
+    "quando": "2026-12-24T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta tradicao de natal/story.mp4"
+    ]
+  },
+  {
+    "id": "post victor hugo amado apesar de si",
+    "quando": "2026-12-24T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/victor hugo amado apesar de si/slide_1.jpg"
+    ],
+    "legenda": "Victor Hugo: a maior felicidade da vida.\n\nEm Os Miseráveis, Hugo diz que nada supera a certeza de ser amado, e não pelo que fazemos de bom, mas apesar dos nossos defeitos. Na véspera de Natal, vale lembrar de quem continua do nosso lado mesmo nos dias em que somos difíceis.\n\nMande para quem te ama apesar de tudo.\n\nQuem é essa pessoa na sua vida?\n\n#victorhugo #osmiseraveis #literatura #frases #natal"
+  },
+  {
+    "id": "reel epicuro amizade",
+    "quando": "2026-12-24T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/epicuro amizade/reel.mp4",
+      "reels/epicuro amizade/capa.jpg"
+    ],
+    "legenda": "Epicuro: o maior bem da vida é a amizade.\n\nO filósofo do prazer não falava de luxo: para ele, a felicidade estava em comer pão e queijo no jardim com os amigos. Neste Natal, alguns dos lugares mais importantes da mesa podem ser de quem não é parente de sangue.\n\nMande para o amigo que é família.\n\nQuem é o amigo que você considera família?\n\n#epicuro #filosofia #amizade #frases #natal"
+  },
+  {
+    "id": "post marco aurelio ceia de natal",
+    "quando": "2026-12-24T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/marco aurelio ceia de natal/slide_1.jpg",
+      "posts/marco aurelio ceia de natal/slide_2.jpg",
+      "posts/marco aurelio ceia de natal/slide_3.jpg",
+      "posts/marco aurelio ceia de natal/slide_4.jpg",
+      "posts/marco aurelio ceia de natal/slide_5.jpg",
+      "posts/marco aurelio ceia de natal/slide_6.jpg",
+      "posts/marco aurelio ceia de natal/slide_7.jpg"
+    ],
+    "legenda": "Marco Aurélio: como sobreviver à ceia de Natal.\n\nNas Meditações, o imperador se preparava todo dia para encontrar gente intrometida, ingrata e arrogante. Não para odiar ninguém, mas para não ser pego de surpresa. Serve para a pergunta sobre o namoro, a piada sobre o emprego e a discussão sobre política de hoje à noite.\n\nArraste para ver o conselho completo.\n\nMande para quem vai sentar do seu lado na ceia.\n\nQual é a pergunta que você mais teme ouvir na ceia?\n\n#marcoaurelio #meditacoes #estoicismo #filosofia #natal"
+  },
+  {
+    "id": "reel dickens natal o ano inteiro",
+    "quando": "2026-12-24T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/dickens natal o ano inteiro/reel.mp4",
+      "reels/dickens natal o ano inteiro/capa.jpg"
+    ],
+    "legenda": "Dickens: como guardar o Natal durante o ano inteiro.\n\nEm Um Conto de Natal, Scrooge acorda depois dos três fantasmas e faz essa promessa. Não é sobre presentes nem enfeites: é manter a generosidade e a atenção às pessoas quando dezembro acabar.\n\nMande para quem é Natal o ano todo.\n\nO que do Natal você queria levar para 2027?\n\n#charlesdickens #umcontodenatal #literatura #frases #natal"
+  },
+  {
+    "id": "story chamada dickens natal",
+    "quando": "2026-12-24T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada dickens natal/story.mp4"
+    ]
   }
 ]

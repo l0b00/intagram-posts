@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Marco Aurélio · Meditações",
+   "titulo": "Como sobreviver à ceia de Natal.",
+   "subtitulo": "O conselho de um imperador romano para lidar com gente difícil."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Diga a si mesmo logo cedo: hoje vou encontrar o intrometido, o ingrato, o arrogante, o falso, o invejoso.",
+   "autor": "Marco Aurélio",
+   "obra": "Meditações (2.1)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Não era pessimismo",
+   "corpo": "Marco Aurélio governava Roma e escrevia isso para si mesmo, num caderno que nunca pensou publicar.\n\nO objetivo não era odiar ninguém. Era não ser pego de surpresa: quem já espera a alfinetada sofre menos quando ela vem."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Não posso me irritar com meu parente nem odiá-lo: nascemos para cooperar, como os pés, as mãos, as pálpebras.",
+   "autor": "Marco Aurélio",
+   "obra": "Meditações (2.1)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Na ceia de hoje",
+   "corpo": "A pergunta sobre o namoro, a piada sobre o emprego, a discussão sobre política.\n\nVocê já sabe que vai acontecer. Então prepare uma resposta curta e mude de assunto. Ninguém te arrasta para a briga sem você aceitar o convite."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que fica",
+   "corpo": "A pessoa que te irrita também está ali por um motivo.\n\nCeia não é tribunal. É uma chance rara de estar junto, com os defeitos dos dois lados da mesa."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Quem é o \"intrometido\" da sua ceia?\n\nMande para quem vai sentar do seu lado hoje."
+  }
+ ]
+}

@@ -92,3 +92,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-23 | 12:30 | carrossel | boecio a roda da fortuna | Boécio, A Consolação da Filosofia (II) | A roda da Fortuna: o que ela dá, ela tira; "nada é miserável a não ser quando assim o julgas" (ano difícil) |
 | 2026-12-23 | 18:00 | reel | tolstoi paciencia e tempo | Tolstói, Guerra e Paz | Os dois guerreiros mais fortes: a paciência e o tempo (música: chopin_preludio_op28_15) |
 | 2026-12-23 | 21:00 | story | chamada tolstoi paciencia | Tolstói | Chamada para o Reel das 18:00 |
+| 2026-12-24 | 07:30 | story | pergunta tradicao de natal | (pergunta) | Que tradição de Natal da sua família você nunca deixaria de fazer (resposta por DM) |
+| 2026-12-24 | 08:00 | imagem | victor hugo amado apesar de si | Victor Hugo, Os Miseráveis | A suprema felicidade é a certeza de ser amado apesar de si mesmo (véspera de Natal) |
+| 2026-12-24 | 10:00 | reel | epicuro amizade | Epicuro, Máximas Principais (27) | O maior bem que a sabedoria dá para a felicidade é a amizade (amigo que é família; música: satie_gymnopedie_2_violao) |
+| 2026-12-24 | 12:30 | carrossel | marco aurelio ceia de natal | Marco Aurélio, Meditações (2.1) | Como sobreviver à ceia: esperar o intrometido e o arrogante; nascemos para cooperar |
+| 2026-12-24 | 18:00 | reel | dickens natal o ano inteiro | Dickens, Um Conto de Natal | Honrarei o Natal no coração e tentarei guardá-lo o ano inteiro (música: chopin_noturno_op9_2) |
+| 2026-12-24 | 21:00 | story | chamada dickens natal | Dickens | Chamada para o Reel das 18:00 |
