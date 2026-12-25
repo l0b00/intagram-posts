@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "O. Henry · O Presente dos Magos",
+   "titulo": "O presente que deu errado e foi perfeito.",
+   "subtitulo": "Um conto de Natal de 1905 sobre o que realmente damos a alguém."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Um dólar e oitenta e sete centavos. Era tudo.",
+   "autor": "O. Henry",
+   "obra": "O Presente dos Magos"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A história",
+   "corpo": "Della e Jim são um casal pobre de Nova York. Na véspera de Natal, ela vende o próprio cabelo, o que tinha de mais bonito, para comprar uma corrente para o relógio dele.\n\nAo mesmo tempo, Jim vende o relógio para comprar os pentes que ela tanto queria."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Os presentes \"inúteis\"",
+   "corpo": "Ela fica com os pentes e sem o cabelo. Ele fica com a corrente e sem o relógio.\n\nParece uma piada cruel. Mas cada um deu ao outro a coisa mais valiosa que tinha."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "De todos os que dão presentes, esses dois foram os mais sábios.",
+   "autor": "O. Henry",
+   "obra": "O Presente dos Magos"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Depois da troca de presentes",
+   "corpo": "O valor de um presente não está na etiqueta. Está no que a pessoa abriu mão para te dar: tempo, atenção, um pedaço dela.\n\nHoje, repare menos no que veio no pacote e mais em quem pensou em você."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Qual presente simples você nunca esqueceu?\n\nMande para quem já te deu algo que não tinha preço."
+  }
+ ]
+}

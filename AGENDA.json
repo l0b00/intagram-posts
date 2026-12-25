@@ -910,5 +910,65 @@
     "midia": [
       "stories/chamada dickens natal/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta presente sem preco",
+    "quando": "2026-12-25T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta presente sem preco/story.mp4"
+    ]
+  },
+  {
+    "id": "post emerson melhor dia do ano",
+    "quando": "2026-12-25T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/emerson melhor dia do ano/slide_1.jpg"
+    ],
+    "legenda": "Emerson: todo dia é o melhor dia do ano.\n\nPassamos o ano esperando datas especiais (o Natal, as férias, a virada) para enfim aproveitar a vida. Emerson inverte a lógica: o dia comum também é o melhor, se a gente estiver presente nele. Hoje é Natal, mas a ideia vale para a segunda-feira que vem.\n\nMande para quem vive contando os dias para as férias.\n\nQual dia comum deste ano você guardaria para sempre?\n\n#emerson #filosofia #frases #natal #reflexao"
+  },
+  {
+    "id": "reel seneca intencao de quem da",
+    "quando": "2026-12-25T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/seneca intencao de quem da/reel.mp4",
+      "reels/seneca intencao de quem da/capa.jpg"
+    ],
+    "legenda": "Sêneca: o que vale num presente é a intenção.\n\nSêneca escreveu um livro inteiro sobre dar e receber. Para ele, o benefício não está no objeto, mas no ânimo de quem dá. A meia repetida ou o livro errado podem carregar mais cuidado do que o presente caro escolhido às pressas.\n\nMande para quem te deu um presente com carinho.\n\nQual presente deste Natal tocou você de verdade?\n\n#seneca #estoicismo #filosofia #frases #natal"
+  },
+  {
+    "id": "post o henry o presente dos magos",
+    "quando": "2026-12-25T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/o henry o presente dos magos/slide_1.jpg",
+      "posts/o henry o presente dos magos/slide_2.jpg",
+      "posts/o henry o presente dos magos/slide_3.jpg",
+      "posts/o henry o presente dos magos/slide_4.jpg",
+      "posts/o henry o presente dos magos/slide_5.jpg",
+      "posts/o henry o presente dos magos/slide_6.jpg",
+      "posts/o henry o presente dos magos/slide_7.jpg"
+    ],
+    "legenda": "O Presente dos Magos, de O. Henry: o conto de Natal sobre o presente que deu errado.\n\nDella vende o cabelo para comprar uma corrente para o relógio de Jim. Jim vende o relógio para comprar pentes para o cabelo de Della. Os presentes ficam inúteis, e mesmo assim é uma das histórias de amor mais bonitas da literatura: cada um deu o que tinha de mais valioso.\n\nArraste para ver a história e o que ela diz sobre os presentes de hoje.\n\nMande para quem já te deu algo que não tinha preço.\n\nQual presente simples você nunca esqueceu?\n\n#ohenry #contodenatal #literatura #livros #natal"
+  },
+  {
+    "id": "reel ovidio a gota fura a pedra",
+    "quando": "2026-12-25T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/ovidio a gota fura a pedra/reel.mp4",
+      "reels/ovidio a gota fura a pedra/capa.jpg"
+    ],
+    "legenda": "Ovídio: a gota fura a pedra.\n\nNenhuma gota sozinha faz diferença, nem um dia de uso gasta um anel. Mas a repetição faz o que a força não faz. Antes de listar metas enormes para 2027, vale escolher um hábito pequeno o bastante para repetir todo dia.\n\nSalve para reler quando a meta parecer longe demais.\n\nQual hábito pequeno você quer começar em janeiro?\n\n#ovidio #filosofia #frases #metas #habitos"
+  },
+  {
+    "id": "story chamada ovidio gota",
+    "quando": "2026-12-25T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada ovidio gota/story.mp4"
+    ]
   }
 ]

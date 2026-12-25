@@ -98,3 +98,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-24 | 12:30 | carrossel | marco aurelio ceia de natal | Marco Aurélio, Meditações (2.1) | Como sobreviver à ceia: esperar o intrometido e o arrogante; nascemos para cooperar |
 | 2026-12-24 | 18:00 | reel | dickens natal o ano inteiro | Dickens, Um Conto de Natal | Honrarei o Natal no coração e tentarei guardá-lo o ano inteiro (música: chopin_noturno_op9_2) |
 | 2026-12-24 | 21:00 | story | chamada dickens natal | Dickens | Chamada para o Reel das 18:00 |
+| 2026-12-25 | 07:30 | story | pergunta presente sem preco | (pergunta) | Qual foi o melhor presente que você já ganhou sem custar nada (resposta por DM; ligada ao carrossel de O. Henry) |
+| 2026-12-25 | 08:00 | imagem | emerson melhor dia do ano | Ralph Waldo Emerson, Sociedade e Solidão ("Trabalhos e Dias") | Escreva no coração que todo dia é o melhor dia do ano (não esperar datas especiais) |
+| 2026-12-25 | 10:00 | reel | seneca intencao de quem da | Sêneca, Sobre os Benefícios (I, 6) | Não importa o que se dá, mas com que intenção (presentes de Natal; música: schumann_traumerei) |
+| 2026-12-25 | 12:30 | carrossel | o henry o presente dos magos | O. Henry, O Presente dos Magos | Della vende o cabelo, Jim vende o relógio: o valor do presente é o que se abre mão para dar |
+| 2026-12-25 | 18:00 | reel | ovidio a gota fura a pedra | Ovídio, Cartas do Ponto (IV, 10) | A gota fura a pedra; o anel se gasta com o uso (hábitos pequenos para 2027; música: bach_preludio_bwv846) |
+| 2026-12-25 | 21:00 | story | chamada ovidio gota | Ovídio | Chamada para o Reel das 18:00 |
