@@ -970,5 +970,65 @@
     "midia": [
       "stories/chamada ovidio gota/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta licao de 2026",
+    "quando": "2026-12-26T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta licao de 2026/story.mp4"
+    ]
+  },
+  {
+    "id": "post agostinho o que e o tempo",
+    "quando": "2026-12-26T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/agostinho o que e o tempo/slide_1.jpg"
+    ],
+    "legenda": "Santo Agostinho: o que é o tempo?\n\nTodo mundo sabe o que é o tempo até alguém pedir uma explicação. Agostinho escreveu isso há 1.600 anos, e a sensação continua a mesma: 26 de dezembro e a pergunta de sempre, para onde foi este ano? Ele conclui que o tempo vive na nossa mente, como memória, atenção e espera. Talvez por isso um ano cheio de presença pareça mais longo.\n\nMande para quem vive dizendo que o ano passou voando.\n\nO seu 2026 passou rápido ou devagar?\n\n#santoagostinho #filosofia #tempo #confissoes #reflexao"
+  },
+  {
+    "id": "reel horacio colha o dia",
+    "quando": "2026-12-26T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/horacio colha o dia/reel.mp4",
+      "reels/horacio colha o dia/capa.jpg"
+    ],
+    "legenda": "Carpe diem: o que Horácio quis dizer de verdade.\n\nA frase inteira é \"colha o dia e confie o mínimo possível no amanhã\". Não é um convite à pressa nem à farra, é um aviso contra o adiamento. Nesta semana entre o Natal e o Ano-Novo, é fácil empurrar tudo para janeiro, como se o dia 1º viesse com outra versão de nós.\n\nMande para quem vive adiando.\n\nO que você está deixando para janeiro que dá para começar hoje?\n\n#carpediem #horacio #filosofia #frases #reflexao"
+  },
+  {
+    "id": "post dante a selva escura",
+    "quando": "2026-12-26T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/dante a selva escura/slide_1.jpg",
+      "posts/dante a selva escura/slide_2.jpg",
+      "posts/dante a selva escura/slide_3.jpg",
+      "posts/dante a selva escura/slide_4.jpg",
+      "posts/dante a selva escura/slide_5.jpg",
+      "posts/dante a selva escura/slide_6.jpg",
+      "posts/dante a selva escura/slide_7.jpg"
+    ],
+    "legenda": "Dante, A Divina Comédia: o poema que começa com um homem perdido.\n\n\"No meio do caminho da nossa vida, eu me encontrei numa selva escura.\" O maior poema da Itália não abre com um herói, mas com alguém que admite que se perdeu. E a saída não é um atalho: Virgílio diz que ele precisa seguir por outro caminho, e não vai sozinho.\n\nArraste para ver o que isso diz sobre fechar um ano difícil.\n\nEnvie para quem foi o seu guia este ano.\n\nQuem foi o seu Virgílio em 2026?\n\n#dante #divinacomedia #literatura #livros #classicos"
+  },
+  {
+    "id": "reel kafka o machado do livro",
+    "quando": "2026-12-26T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/kafka o machado do livro/reel.mp4",
+      "reels/kafka o machado do livro/capa.jpg"
+    ],
+    "legenda": "Kafka: para que serve um livro.\n\nAos 20 anos, numa carta a um amigo, Kafka disse que não valia a pena ler livros que só nos deixam confortáveis. Um livro de verdade quebra o gelo por dentro: muda uma ideia, desperta algo que estava parado. Na hora de escolher as leituras de 2027, vale procurar um desses.\n\nMande para quem te deu um livro que mudou você.\n\nQual livro foi o seu machado?\n\n#kafka #livros #literatura #leitura #frases"
+  },
+  {
+    "id": "story chamada kafka machado",
+    "quando": "2026-12-26T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada kafka machado/story.mp4"
+    ]
   }
 ]

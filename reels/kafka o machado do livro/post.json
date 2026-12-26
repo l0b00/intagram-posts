@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "beethoven_sonata_ao_luar",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "Qual livro\nmudou você?",
+   "texto": "Um livro tem que ser o machado para o mar congelado dentro de nós.",
+   "autor": "Franz Kafka",
+   "obra": "Carta a Oskar Pollak (1904)",
+   "fim": "Mande para quem te deu um livro."
+  }
+ ]
+}

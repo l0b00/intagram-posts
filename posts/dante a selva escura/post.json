@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Dante · A Divina Comédia",
+   "titulo": "O poema mais famoso da Itália começa com um homem perdido.",
+   "subtitulo": "E o que ele ensina para quem fecha o ano sem rumo."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "No meio do caminho da nossa vida, eu me encontrei numa selva escura, pois o caminho certo estava perdido.",
+   "autor": "Dante Alighieri",
+   "obra": "Inferno (I, 1-3)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quem fala",
+   "corpo": "A cena se passa em 1300, quando Dante tinha 35 anos, a metade da vida para a época. Ele escreveu o poema depois, já exilado de Florença, longe de casa.\n\nO poema não começa com um herói. Começa com alguém que se perdeu e admite isso."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O atalho que não existe",
+   "corpo": "Dante vê uma colina iluminada e tenta subir direto. Três feras bloqueiam o caminho.\n\nAí aparece o poeta Virgílio e diz que ele precisa seguir por outro caminho: atravessar o Inferno e o Purgatório antes de chegar à luz."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Convém que sigas por outro caminho.",
+   "autor": "Virgílio a Dante",
+   "obra": "Inferno (I, 91)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Final de ano é quando a selva escura aparece: o emprego que não fez sentido, a relação que acabou, o plano que não saiu.\n\nDante sugere duas coisas: admitir que se perdeu é o primeiro passo, e ninguém sai sozinho. Ele precisou de um guia."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Quem foi o seu Virgílio em 2026?\n\nEnvie para essa pessoa e salve para reler em dezembro que vem."
+  }
+ ]
+}

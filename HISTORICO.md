@@ -104,3 +104,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-25 | 12:30 | carrossel | o henry o presente dos magos | O. Henry, O Presente dos Magos | Della vende o cabelo, Jim vende o relógio: o valor do presente é o que se abre mão para dar |
 | 2026-12-25 | 18:00 | reel | ovidio a gota fura a pedra | Ovídio, Cartas do Ponto (IV, 10) | A gota fura a pedra; o anel se gasta com o uso (hábitos pequenos para 2027; música: bach_preludio_bwv846) |
 | 2026-12-25 | 21:00 | story | chamada ovidio gota | Ovídio | Chamada para o Reel das 18:00 |
+| 2026-12-26 | 07:30 | story | pergunta licao de 2026 | (pergunta) | Qual foi a maior lição que 2026 te deu (resposta por DM) |
+| 2026-12-26 | 08:00 | imagem | agostinho o que e o tempo | Santo Agostinho, Confissões (XI, 14) | O que é o tempo? Se ninguém me pergunta, sei; se quero explicar, não sei (para onde foi o ano) |
+| 2026-12-26 | 10:00 | reel | horacio colha o dia | Horácio, Odes (I, 11) | Carpe diem: colha o dia e confie o mínimo no amanhã (não deixar tudo para janeiro; música: satie_gymnopedie_1) |
+| 2026-12-26 | 12:30 | carrossel | dante a selva escura | Dante, A Divina Comédia (Inferno I) | A selva escura no meio do caminho; "convém que sigas por outro caminho"; quem foi o seu Virgílio (fim de ano) |
+| 2026-12-26 | 18:00 | reel | kafka o machado do livro | Kafka, Carta a Oskar Pollak (1904) | Um livro tem que ser o machado para o mar congelado dentro de nós (música: beethoven_sonata_ao_luar) |
+| 2026-12-26 | 21:00 | story | chamada kafka machado | Kafka | Chamada para o Reel das 18:00 |
