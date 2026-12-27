@@ -110,3 +110,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-26 | 12:30 | carrossel | dante a selva escura | Dante, A Divina Comédia (Inferno I) | A selva escura no meio do caminho; "convém que sigas por outro caminho"; quem foi o seu Virgílio (fim de ano) |
 | 2026-12-26 | 18:00 | reel | kafka o machado do livro | Kafka, Carta a Oskar Pollak (1904) | Um livro tem que ser o machado para o mar congelado dentro de nós (música: beethoven_sonata_ao_luar) |
 | 2026-12-26 | 21:00 | story | chamada kafka machado | Kafka | Chamada para o Reel das 18:00 |
+| 2026-12-27 | 07:30 | story | pergunta deixar em 2026 | (pergunta) | O que você vai deixar em 2026 (resposta por DM) |
+| 2026-12-27 | 08:00 | imagem | montaigne alegria constante | Montaigne, Ensaios (I, 26) | A marca mais segura da sabedoria é uma alegria constante (não se levar tão a sério no fim do ano) |
+| 2026-12-27 | 10:00 | reel | heraclito o mesmo rio | Heráclito, Fragmentos | Ninguém entra duas vezes no mesmo rio (você mudou em 2026; música: chopin_preludio_op28_15) |
+| 2026-12-27 | 12:30 | carrossel | machado o alienista | Machado de Assis, O Alienista | Bacamarte interna a cidade e termina internando a si mesmo: desconfiar da própria régua |
+| 2026-12-27 | 18:00 | reel | epicteto o que depende de nos | Epicteto, Manual (1) | Umas coisas dependem de nós, outras não (metas para 2027; música: bach_concerto_italiano_andante) |
+| 2026-12-27 | 21:00 | story | chamada epicteto | Epicteto | Chamada para o Reel das 18:00 |

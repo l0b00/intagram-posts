@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Machado de Assis · O Alienista",
+   "titulo": "Um médico decidiu descobrir quem era louco na cidade.",
+   "subtitulo": "No fim, sobrou uma pessoa só para internar."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A história",
+   "corpo": "Simão Bacamarte, médico respeitado, abre um hospício em Itaguaí: a Casa Verde.\n\nComeça pelos casos evidentes. Depois interna quem é vaidoso, quem gasta demais, quem muda de opinião. Logo, quatro quintos da cidade estão lá dentro."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "A razão é o perfeito equilíbrio de todas as faculdades; fora daí insânia, insânia e só insânia.",
+   "autor": "Machado de Assis",
+   "obra": "O Alienista"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A virada",
+   "corpo": "Com quase todos presos, Bacamarte conclui que errou a conta: se a maioria é desequilibrada, o normal é o desequilíbrio.\n\nSolta todos e passa a internar o contrário: os modestos, os leais, os justos. Até perceber que só um homem reúne todas as virtudes. Ele mesmo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O fim",
+   "corpo": "Bacamarte se tranca sozinho na Casa Verde para estudar a si mesmo, e morre ali meses depois.\n\nMachado ri de quem confia tanto na própria régua que nunca desconfia dela."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Todo mundo tem a sua Casa Verde: o grupo da família, o trabalho, a internet. Quem pensa diferente vira \"doido\".\n\nAntes de internar os outros, vale conferir a régua que você está usando."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Quem você internaria na sua Casa Verde?\n\nMande para quem acha que todo mundo é doido, menos ele."
+  }
+ ]
+}

@@ -1030,5 +1030,65 @@
     "midia": [
       "stories/chamada kafka machado/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta deixar em 2026",
+    "quando": "2026-12-27T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta deixar em 2026/story.mp4"
+    ]
+  },
+  {
+    "id": "post montaigne alegria constante",
+    "quando": "2026-12-27T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/montaigne alegria constante/slide_1.jpg"
+    ],
+    "legenda": "Montaigne: a marca mais segura da sabedoria não é ter resposta para tudo.\n\nPara ele, é uma alegria constante. Não a euforia de um dia bom, mas um jeito leve de atravessar os dias ruins sem se levar tão a sério.\n\nNo fim do ano, com balanço, metas e cobranças, vale lembrar: quem entende alguma coisa da vida costuma rir mais, não menos.\n\nMande para quem anda levando tudo a sério demais.\n\nPara você, sabedoria tem mais cara de seriedade ou de leveza?\n\n#montaigne #filosofia #ensaios #sabedoria #frasesdefilosofia"
+  },
+  {
+    "id": "reel heraclito o mesmo rio",
+    "quando": "2026-12-27T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/heraclito o mesmo rio/reel.mp4",
+      "reels/heraclito o mesmo rio/capa.jpg"
+    ],
+    "legenda": "Heráclito: ninguém entra duas vezes no mesmo rio.\n\nO rio já é outra água, e quem entra também já é outra pessoa. Há 2.500 anos, Heráclito dizia que tudo flui.\n\nNo fim do ano, isso ajuda a olhar para trás com menos culpa: a pessoa que errou em janeiro não é exatamente a mesma que está lendo isto agora.\n\nMande para quem não é mais o mesmo de um ano atrás.\n\nO que mais mudou em você em 2026?\n\n#heraclito #filosofiagrega #filosofia #pensamentododia #fimdeano"
+  },
+  {
+    "id": "post machado o alienista",
+    "quando": "2026-12-27T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/machado o alienista/slide_1.jpg",
+      "posts/machado o alienista/slide_2.jpg",
+      "posts/machado o alienista/slide_3.jpg",
+      "posts/machado o alienista/slide_4.jpg",
+      "posts/machado o alienista/slide_5.jpg",
+      "posts/machado o alienista/slide_6.jpg",
+      "posts/machado o alienista/slide_7.jpg"
+    ],
+    "legenda": "O Alienista, de Machado de Assis: o médico que quis decidir quem era louco.\n\nSimão Bacamarte abre um hospício em Itaguaí e vai internando a cidade inteira. Depois inverte a teoria, solta todos e termina trancando a única pessoa que lhe parece perfeita: ele mesmo.\n\nMachado ri de quem confia tanto na própria régua que nunca desconfia dela. E essa régua aparece no grupo da família, no trabalho, na internet.\n\nArraste para ver a história e a virada final.\n\nMande para quem acha que todo mundo é doido, menos ele.\n\nQuem você internaria na sua Casa Verde?\n\n#machadodeassis #oalienista #literaturabrasileira #classicosdaliteratura #dicadelivro"
+  },
+  {
+    "id": "reel epicteto o que depende de nos",
+    "quando": "2026-12-27T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/epicteto o que depende de nos/reel.mp4",
+      "reels/epicteto o que depende de nos/capa.jpg"
+    ],
+    "legenda": "Estoicismo: antes da lista de metas de 2027, a primeira lição de Epicteto.\n\nO Manual começa assim: umas coisas dependem de nós, outras não. Nossas escolhas, esforço e opiniões dependem; o resultado, a opinião dos outros e a sorte, não.\n\nUma meta como \"ser promovido\" não depende só de você. \"Estudar uma hora por dia\" depende. Vale reescrever a lista com isso em mente.\n\nSalve para revisar suas metas e mande para quem já está planejando 2027.\n\nQual meta da sua lista depende só de você?\n\n#estoicismo #epicteto #filosofiaestoica #metas2027 #filosofia"
+  },
+  {
+    "id": "story chamada epicteto",
+    "quando": "2026-12-27T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada epicteto/story.mp4"
+    ]
   }
 ]
