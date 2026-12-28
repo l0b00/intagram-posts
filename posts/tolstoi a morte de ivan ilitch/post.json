@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Tolstói · A Morte de Ivan Ilitch",
+   "titulo": "Ele fez tudo certo. E no fim se perguntou se a vida inteira tinha sido um erro.",
+   "subtitulo": "A novela mais curta e mais dura de Tolstói."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A história",
+   "corpo": "Ivan Ilitch é juiz, bem casado, bem relacionado. Escolhe a casa, os móveis e os amigos pelo que vão parecer aos outros.\n\nUm dia, pendurando uma cortina, cai e bate o lado do corpo. A dor não passa mais."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "A história da vida de Ivan Ilitch foi a mais simples e comum, e a mais terrível.",
+   "autor": "Liev Tolstói",
+   "obra": "A Morte de Ivan Ilitch"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A pergunta",
+   "corpo": "Doente, ele percebe que a família e os colegas fingem que nada está acontecendo. Ninguém diz a verdade.\n\nE aparece a dúvida que ele evitou a vida toda: e se tudo o que eu vivi não foi o que devia ter sido?"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Quem o salva",
+   "corpo": "Gerássim, o jovem criado, é o único que não mente. Passa horas segurando as pernas do patrão para aliviar a dor, sem reclamar.\n\nPara ele, todos vão morrer um dia; por que não ajudar? Ivan encontra consolo em quem não finge."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "O perigo não é viver mal de propósito. É viver no automático, escolhendo pelo que os outros vão achar.\n\nAntes da lista de metas de 2027, vale perguntar: isso é o que eu quero ou só o que fica bem?"
+  },
+  {
+   "tipo": "fim",
+   "texto": "Quem é o Gerássim da sua vida?\n\nSalve para reler antes de escrever suas metas de 2027."
+  }
+ ]
+}

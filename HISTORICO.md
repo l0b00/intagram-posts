@@ -116,3 +116,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-27 | 12:30 | carrossel | machado o alienista | Machado de Assis, O Alienista | Bacamarte interna a cidade e termina internando a si mesmo: desconfiar da própria régua |
 | 2026-12-27 | 18:00 | reel | epicteto o que depende de nos | Epicteto, Manual (1) | Umas coisas dependem de nós, outras não (metas para 2027; música: bach_concerto_italiano_andante) |
 | 2026-12-27 | 21:00 | story | chamada epicteto | Epicteto | Chamada para o Reel das 18:00 |
+| 2026-12-28 | 07:30 | story | pergunta livro de 2027 | (pergunta) | Qual livro você quer ler em 2027 (resposta por DM) |
+| 2026-12-28 | 08:00 | imagem | nietzsche torna-te quem es | Nietzsche, A Gaia Ciência (§ 270) | O que diz a tua consciência? "Torna-te quem tu és" (metas sem virar outra pessoa) |
+| 2026-12-28 | 10:00 | reel | wilde experiencia e erros | Oscar Wilde, O Leque de Lady Windermere (III) | Experiência é o nome que todo mundo dá aos próprios erros (balanço do ano; música: satie_gymnopedie_1) |
+| 2026-12-28 | 12:30 | carrossel | tolstoi a morte de ivan ilitch | Tolstói, A Morte de Ivan Ilitch | Viver para parecer: "a mais simples e comum, e a mais terrível"; Gerássim, o único que não mente (metas de 2027) |
+| 2026-12-28 | 18:00 | reel | goethe saber e fazer | Goethe, Máximas e Reflexões | Não basta saber, é preciso aplicar; não basta querer, é preciso fazer (metas de 2027; música: bach_goldberg_aria) |
+| 2026-12-28 | 21:00 | story | chamada goethe fazer | Goethe | Chamada para o Reel das 18:00 |

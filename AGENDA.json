@@ -1090,5 +1090,65 @@
     "midia": [
       "stories/chamada epicteto/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta livro de 2027",
+    "quando": "2026-12-28T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta livro de 2027/story.mp4"
+    ]
+  },
+  {
+    "id": "post nietzsche torna-te quem es",
+    "quando": "2026-12-28T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/nietzsche torna-te quem es/slide_1.jpg"
+    ],
+    "legenda": "Nietzsche: \"Torna-te quem tu és\" é das frases mais curtas e mais exigentes da filosofia.\n\nNa Gaia Ciência, é a resposta da consciência. Não fala de virar outra pessoa em janeiro, mas de parar de viver o roteiro dos outros e assumir o que você já carrega.\n\nNas metas de fim de ano, vale perguntar: isso me aproxima de quem eu sou ou de quem esperam que eu seja?\n\nMande para quem vai começar 2027 tentando ser outra pessoa.\n\nO que te impede de ser quem você é?\n\n#nietzsche #filosofia #agaiaciencia #autoconhecimento #frasesdefilosofia"
+  },
+  {
+    "id": "reel wilde experiencia e erros",
+    "quando": "2026-12-28T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/wilde experiencia e erros/reel.mp4",
+      "reels/wilde experiencia e erros/capa.jpg"
+    ],
+    "legenda": "Oscar Wilde: experiência é o nome que todo mundo dá aos próprios erros.\n\nA frase é de uma personagem de O Leque de Lady Windermere, e é uma piada séria: ninguém chama de experiência o que deu certo de primeira.\n\nNo balanço do ano, os erros de 2026 não são só peso. Se você aprendeu com eles, já mudaram de nome.\n\nMande para quem está se culpando demais por este ano.\n\nQual erro de 2026 virou experiência para você?\n\n#oscarwilde #literatura #frasesdelivros #fimdeano #pensamentododia"
+  },
+  {
+    "id": "post tolstoi a morte de ivan ilitch",
+    "quando": "2026-12-28T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/tolstoi a morte de ivan ilitch/slide_1.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_2.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_3.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_4.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_5.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_6.jpg",
+      "posts/tolstoi a morte de ivan ilitch/slide_7.jpg"
+    ],
+    "legenda": "A Morte de Ivan Ilitch, de Tolstói: o homem que fez tudo certo e descobriu tarde que viveu para parecer.\n\nJuiz respeitado, casa bonita, amigos certos. Quando adoece, todos fingem que está tudo bem, e só o criado Gerássim tem coragem de ser sincero com ele.\n\nSão menos de cem páginas, e servem de espelho para quem vive no automático, escolhendo pelo que os outros vão achar.\n\nArraste para ver a história e a pergunta que ela deixa.\n\nSalve para reler antes de escrever suas metas de 2027.\n\nQuem é o Gerássim da sua vida?\n\n#tolstoi #amortedeivanilitch #literaturarussa #classicosdaliteratura #dicadelivro"
+  },
+  {
+    "id": "reel goethe saber e fazer",
+    "quando": "2026-12-28T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/goethe saber e fazer/reel.mp4",
+      "reels/goethe saber e fazer/capa.jpg"
+    ],
+    "legenda": "Goethe: não basta saber, é preciso aplicar; não basta querer, é preciso fazer.\n\nEstá nas Máximas e Reflexões, e cai como uma luva nesta semana de listas de metas. Saber o que fazer e querer fazer são só o começo.\n\nEm vez de dez metas bonitas, escolha uma e decida o primeiro passo concreto para a primeira semana de janeiro.\n\nMande para quem já fez a lista e ainda não saiu do papel.\n\nQual é a meta de 2027 que você vai começar primeiro?\n\n#goethe #filosofia #metas2027 #pensamentododia #frasesdefilosofia"
+  },
+  {
+    "id": "story chamada goethe fazer",
+    "quando": "2026-12-28T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada goethe fazer/story.mp4"
+    ]
   }
 ]
