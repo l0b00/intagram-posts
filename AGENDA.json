@@ -1150,5 +1150,65 @@
     "midia": [
       "stories/chamada goethe fazer/story.mp4"
     ]
+  },
+  {
+    "id": "story pergunta porta fechada",
+    "quando": "2026-12-29T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/pergunta porta fechada/story.mp4"
+    ]
+  },
+  {
+    "id": "post seneca nao ousamos",
+    "quando": "2026-12-29T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/seneca nao ousamos/slide_1.jpg"
+    ],
+    "legenda": "Sêneca: não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas parecem difíceis.\n\nEle escreveu isso numa carta ao amigo Lucílio. A ideia é simples e incômoda: boa parte da dificuldade está no tempo que passamos olhando para a coisa sem começar. Quanto mais adiamos, maior ela fica na cabeça.\n\nA conversa que você evita, a matrícula que nunca faz, o projeto parado na gaveta: o primeiro passo costuma ser menor do que parece.\n\nMande para quem está adiando algo que já sabe que precisa fazer.\n\nO que você vai ousar começar em 2027?\n\n#seneca #estoicismo #filosofia #coragem #metas2027"
+  },
+  {
+    "id": "reel cervantes filho de suas obras",
+    "quando": "2026-12-29T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/cervantes filho de suas obras/reel.mp4",
+      "reels/cervantes filho de suas obras/capa.jpg"
+    ],
+    "legenda": "Dom Quixote: cada um é filho de suas obras.\n\nCervantes põe essa frase na boca do próprio Quixote. Não somos o que prometemos nem o que planejamos ser, somos o que fazemos todos os dias.\n\nNeste fim de ano, em vez de olhar só para a lista de intenções, vale olhar para o que você de fato fez em 2026. É ali que você está.\n\nMande para quem vive de promessas.\n\nQual foi a obra de 2026 de que você mais se orgulha?\n\n#domquixote #cervantes #literatura #filosofia #frasesdelivros"
+  },
+  {
+    "id": "post kafka diante da lei",
+    "quando": "2026-12-29T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/kafka diante da lei/slide_1.jpg",
+      "posts/kafka diante da lei/slide_2.jpg",
+      "posts/kafka diante da lei/slide_3.jpg",
+      "posts/kafka diante da lei/slide_4.jpg",
+      "posts/kafka diante da lei/slide_5.jpg",
+      "posts/kafka diante da lei/slide_6.jpg",
+      "posts/kafka diante da lei/slide_7.jpg"
+    ],
+    "legenda": "Kafka, Diante da Lei: um homem esperou a vida inteira por uma permissão que ninguém precisava dar.\n\nA parábola tem uma página e aparece dentro de O Processo. Um homem chega a uma porta aberta, o porteiro diz \"agora não\" e ele passa a vida sentado ao lado dela, esperando. No fim, descobre que aquela entrada era só para ele.\n\nQuantas vezes ficamos no banquinho esperando alguém dizer \"pode\"? Arraste para ver a história e a pergunta que ela deixa para 2027.\n\nMande para quem está há anos esperando a hora certa.\n\nQual porta você está esperando alguém abrir?\n\n#kafka #franzkafka #literatura #oprocesso #livros"
+  },
+  {
+    "id": "reel lao-tse mil leguas",
+    "quando": "2026-12-29T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/lao-tse mil leguas/reel.mp4",
+      "reels/lao-tse mil leguas/capa.jpg"
+    ],
+    "legenda": "Lao-Tsé: uma jornada de mil léguas começa com um único passo.\n\nEstá no capítulo 64 do Tao Te Ching, que fala de cuidar das coisas enquanto ainda são pequenas. Grandes mudanças assustam porque olhamos para o caminho inteiro, e não para o próximo passo.\n\nNão precisa esperar janeiro nem segunda-feira. Escolha o menor passo possível e dê hoje.\n\nMande para quem está deixando tudo para janeiro.\n\nQual vai ser o seu primeiro passo?\n\n#laotse #taoteching #filosofia #metas2027 #pensamentododia"
+  },
+  {
+    "id": "story chamada lao-tse passo",
+    "quando": "2026-12-29T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada lao-tse passo/story.mp4"
+    ]
   }
 ]

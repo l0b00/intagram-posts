@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Kafka · Diante da Lei",
+   "titulo": "Um homem esperou a vida inteira por uma permissão que ninguém precisava dar.",
+   "subtitulo": "Uma parábola de uma página, escondida dentro de O Processo."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A história",
+   "corpo": "Um homem do campo chega a uma porta da Lei. A porta está aberta, mas o porteiro diz que agora ele não pode entrar. Talvez mais tarde.\n\nO homem senta num banquinho ao lado da porta e espera. Dias. Depois, anos."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A espera",
+   "corpo": "Ele tenta de tudo para convencer o porteiro. Dá tudo o que tem. O porteiro aceita, mas avisa que é só para ele não achar que deixou de tentar alguma coisa.\n\nO homem envelhece ali, olhando a mesma porta."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Aqui ninguém mais podia entrar, pois esta entrada era destinada só a você. Agora eu vou embora e vou fechá-la.",
+   "autor": "Franz Kafka",
+   "obra": "Diante da Lei"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O detalhe",
+   "corpo": "A porta esteve aberta o tempo todo. O porteiro nunca empurrou o homem; só disse \"agora não\".\n\nQuem transformou o \"agora não\" em \"nunca\" foi a espera."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "O curso, a conversa difícil, o projeto, a mudança. Quantas vezes estamos no banquinho, esperando alguém dizer \"pode\"?\n\nAntes de 2027 começar, vale perguntar: quem é o seu porteiro? E ele está mesmo fechando a porta?"
+  },
+  {
+   "tipo": "fim",
+   "texto": "Qual porta você está esperando abrir?\n\nMande para quem está há anos no banquinho."
+  }
+ ]
+}

@@ -122,3 +122,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-28 | 12:30 | carrossel | tolstoi a morte de ivan ilitch | Tolstói, A Morte de Ivan Ilitch | Viver para parecer: "a mais simples e comum, e a mais terrível"; Gerássim, o único que não mente (metas de 2027) |
 | 2026-12-28 | 18:00 | reel | goethe saber e fazer | Goethe, Máximas e Reflexões | Não basta saber, é preciso aplicar; não basta querer, é preciso fazer (metas de 2027; música: bach_goldberg_aria) |
 | 2026-12-28 | 21:00 | story | chamada goethe fazer | Goethe | Chamada para o Reel das 18:00 |
+| 2026-12-29 | 07:30 | story | pergunta porta fechada | (pergunta) | Que porta você está esperando alguém abrir para você (resposta por DM; ligada ao carrossel de Kafka) |
+| 2026-12-29 | 08:00 | imagem | seneca nao ousamos | Sêneca, Cartas a Lucílio (104) | Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que são difíceis (coragem para 2027) |
+| 2026-12-29 | 10:00 | reel | cervantes filho de suas obras | Cervantes, Dom Quixote | Cada um é filho de suas obras (somos o que fazemos, não o que prometemos; música: bach_preludio_bwv846) |
+| 2026-12-29 | 12:30 | carrossel | kafka diante da lei | Kafka, Diante da Lei (O Processo) | O homem que esperou a vida toda diante de uma porta aberta, destinada só a ele: esperar permissão |
+| 2026-12-29 | 18:00 | reel | lao-tse mil leguas | Lao-Tsé, Tao Te Ching (64) | Uma jornada de mil léguas começa com um único passo (não esperar janeiro; música: satie_gymnopedie_2_violao) |
+| 2026-12-29 | 21:00 | story | chamada lao-tse passo | Lao-Tsé | Chamada para o Reel das 18:00 |
