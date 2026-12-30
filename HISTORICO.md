@@ -128,3 +128,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-29 | 12:30 | carrossel | kafka diante da lei | Kafka, Diante da Lei (O Processo) | O homem que esperou a vida toda diante de uma porta aberta, destinada só a ele: esperar permissão |
 | 2026-12-29 | 18:00 | reel | lao-tse mil leguas | Lao-Tsé, Tao Te Ching (64) | Uma jornada de mil léguas começa com um único passo (não esperar janeiro; música: satie_gymnopedie_2_violao) |
 | 2026-12-29 | 21:00 | story | chamada lao-tse passo | Lao-Tsé | Chamada para o Reel das 18:00 |
+| 2026-12-30 | 07:30 | story | voce sabia alice | Lewis Carroll, Alice no País das Maravilhas | Você sabia: nasceu de uma história inventada num passeio de barco em 1862 (chamada para o post das 08:00; música: bach_goldberg_aria) |
+| 2026-12-30 | 08:00 | imagem | alice qual caminho | Lewis Carroll, Alice no País das Maravilhas (cap. 6) | Que caminho devo tomar? Depende de onde você quer chegar (destino antes das metas de 2027) |
+| 2026-12-30 | 10:00 | reel | seneca a vida nao e curta | Sêneca, Sobre a Brevidade da Vida (1) | Não é que tenhamos pouco tempo; é que desperdiçamos muito (o ano passou voando; música: beethoven_sonata_ao_luar) |
+| 2026-12-30 | 12:30 | carrossel | franklin o caderno das virtudes | Benjamin Franklin, Autobiografia | 13 virtudes, uma por semana, pontinho preto a cada falha; "Que bem farei hoje?" / "Que bem fiz hoje?" (metas de 2027) |
+| 2026-12-30 | 18:00 | reel | shakespeare o passado e prologo | Shakespeare, A Tempestade (II, 1) | O que passou é prólogo (ano difícil, recomeçar; música: schumann_traumerei) |
+| 2026-12-30 | 21:00 | story | chamada shakespeare prologo | Shakespeare | Chamada para o Reel das 18:00 |

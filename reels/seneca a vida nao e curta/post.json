@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "beethoven_sonata_ao_luar",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "O ano passou\nvoando?",
+   "texto": "Não é que tenhamos pouco tempo; é que desperdiçamos muito.",
+   "autor": "Sêneca",
+   "obra": "Sobre a Brevidade da Vida",
+   "fim": "Mande para quem nunca tem tempo."
+  }
+ ]
+}

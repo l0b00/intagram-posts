@@ -1210,5 +1210,66 @@
     "midia": [
       "stories/chamada lao-tse passo/story.mp4"
     ]
+  },
+  {
+    "id": "story voce sabia alice",
+    "quando": "2026-12-30T07:30:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/voce sabia alice/story.mp4"
+    ]
+  },
+  {
+    "id": "post alice qual caminho",
+    "quando": "2026-12-30T08:00:00-03:00",
+    "tipo": "IMAGEM",
+    "midia": [
+      "posts/alice qual caminho/slide_1.jpg"
+    ],
+    "legenda": "Alice no País das Maravilhas: que caminho devo tomar? Depende de onde você quer chegar.\n\nAlice pergunta ao Gato de Cheshire para onde ir, e ele devolve a pergunta. Quando ela diz que tanto faz, a resposta é óbvia: então qualquer caminho serve.\n\nNa véspera do ano novo, muita gente pergunta \"o que eu faço em 2027?\" antes de saber o que quer. Vale inverter a ordem: primeiro o destino, depois o caminho.\n\nMande para quem ainda não sabe o que quer de 2027.\n\nPara onde você quer chegar no ano que vem?\n\n#alicenopaisdasmaravilhas #lewiscarroll #literatura #livros #metas2027"
+  },
+  {
+    "id": "reel seneca a vida nao e curta",
+    "quando": "2026-12-30T10:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/seneca a vida nao e curta/reel.mp4",
+      "reels/seneca a vida nao e curta/capa.jpg"
+    ],
+    "legenda": "Sêneca: não é que tenhamos pouco tempo; é que desperdiçamos muito.\n\nÉ a abertura de Sobre a Brevidade da Vida. Sêneca diz que a vida é longa o bastante para quem sabe usá-la; ela só parece curta porque a deixamos escorrer em coisas que nem escolhemos.\n\nSe 2026 passou voando, talvez a pergunta não seja quanto tempo faltou, mas para onde ele foi.\n\nMande para quem vive dizendo que não tem tempo.\n\nOnde foi parar a maior parte do seu tempo este ano?\n\n#seneca #estoicismo #filosofia #tempo #pensamentododia"
+  },
+  {
+    "id": "post franklin o caderno das virtudes",
+    "quando": "2026-12-30T12:30:00-03:00",
+    "tipo": "CARROSSEL",
+    "midia": [
+      "posts/franklin o caderno das virtudes/slide_1.jpg",
+      "posts/franklin o caderno das virtudes/slide_2.jpg",
+      "posts/franklin o caderno das virtudes/slide_3.jpg",
+      "posts/franklin o caderno das virtudes/slide_4.jpg",
+      "posts/franklin o caderno das virtudes/slide_5.jpg",
+      "posts/franklin o caderno das virtudes/slide_6.jpg",
+      "posts/franklin o caderno das virtudes/slide_7.jpg",
+      "posts/franklin o caderno das virtudes/slide_8.jpg"
+    ],
+    "legenda": "Benjamin Franklin e as metas de ano novo: o método do caderninho das 13 virtudes.\n\nNa Autobiografia, Franklin conta que listou as virtudes que queria ter e, em vez de atacar todas de uma vez, focava uma por semana, marcando cada falha com um pontinho preto. Todo dia começava com \"Que bem farei hoje?\" e terminava com \"Que bem fiz hoje?\".\n\nArraste para ver o método e como usar em 2027 sem fazer uma lista impossível.\n\nSalve para montar o seu caderninho em janeiro.\n\nQual virtude você colocaria na primeira semana?\n\n#benjaminfranklin #metas2027 #autoconhecimento #habitos #livros"
+  },
+  {
+    "id": "reel shakespeare o passado e prologo",
+    "quando": "2026-12-30T18:00:00-03:00",
+    "tipo": "REEL",
+    "midia": [
+      "reels/shakespeare o passado e prologo/reel.mp4",
+      "reels/shakespeare o passado e prologo/capa.jpg"
+    ],
+    "legenda": "Shakespeare: o que passou é prólogo.\n\nA frase está em A Tempestade. Prólogo é o que vem antes da história principal: prepara, explica, mas não decide o final.\n\nSe 2026 foi difícil, ele não precisa ser o resumo da sua vida. Pode ser só a introdução do que vem agora.\n\nMande para quem quer recomeçar em 2027.\n\nQue capítulo você quer escrever no ano que vem?\n\n#shakespeare #literatura #frasesdelivros #recomeço #anonovo"
+  },
+  {
+    "id": "story chamada shakespeare prologo",
+    "quando": "2026-12-30T21:00:00-03:00",
+    "tipo": "STORY",
+    "midia": [
+      "stories/chamada shakespeare prologo/story.mp4"
+    ]
   }
 ]
