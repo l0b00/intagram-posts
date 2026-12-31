@@ -134,3 +134,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-30 | 12:30 | carrossel | franklin o caderno das virtudes | Benjamin Franklin, Autobiografia | 13 virtudes, uma por semana, pontinho preto a cada falha; "Que bem farei hoje?" / "Que bem fiz hoje?" (metas de 2027) |
 | 2026-12-30 | 18:00 | reel | shakespeare o passado e prologo | Shakespeare, A Tempestade (II, 1) | O que passou é prólogo (ano difícil, recomeçar; música: schumann_traumerei) |
 | 2026-12-30 | 21:00 | story | chamada shakespeare prologo | Shakespeare | Chamada para o Reel das 18:00 |
+| 2026-12-31 | 07:30 | story | pergunta como foi 2026 | (pergunta) | Em uma palavra: como foi o seu 2026 (resposta por DM) |
+| 2026-12-31 | 08:00 | imagem | schopenhauer cada dia uma pequena vida | Schopenhauer, Aforismos para a Sabedoria de Vida | Cada dia é uma pequena vida: despertar é nascer, dormir é morrer (recomeçar toda manhã, não só em janeiro) |
+| 2026-12-31 | 10:00 | reel | marco aurelio dez mil anos | Marco Aurélio, Meditações (4.17) | Não vivas como se tivesses dez mil anos; enquanto podes, torna-te bom (não adiar para 2027; música: bach_preludio_bwv846) |
+| 2026-12-31 | 12:30 | carrossel | dostoievski uma boa lembranca | Dostoiévski, Os Irmãos Karamázov (Epílogo) | Discurso da pedra: nada é mais forte e útil que uma boa lembrança; lista de 3 boas lembranças de 2026 |
+| 2026-12-31 | 18:00 | reel | tennyson deixa o ano ir | Alfred Tennyson, In Memoriam (CVI) | Fora o velho, entre o novo; o ano está indo, deixa-o ir (virada do ano; música: chopin_noturno_op9_2) |
+| 2026-12-31 | 21:00 | story | chamada tennyson deixa ir | Tennyson | Chamada para o Reel das 18:00 |

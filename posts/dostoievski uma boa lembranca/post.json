@@ -1,0 +1,40 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Dostoiévski · Os Irmãos Karamázov",
+   "titulo": "No último dia do ano, todo mundo conta os erros. Dostoiévski sugere contar outra coisa.",
+   "subtitulo": "O discurso da pedra, nas últimas páginas do livro."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A cena",
+   "corpo": "O livro termina num enterro. Iliúcha, um menino, morreu. Depois da cerimônia, Aliócha reúne os amigos dele perto de uma pedra.\n\nE, em vez de falar só de dor, ele fala de memória."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Não há nada mais elevado, mais forte, mais saudável e mais útil para a vida do que uma boa lembrança.",
+   "autor": "Fiódor Dostoiévski",
+   "obra": "Os Irmãos Karamázov (Epílogo)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Por que isso importa",
+   "corpo": "Aliócha diz que basta uma única boa lembrança guardada no coração para, um dia, ela nos salvar.\n\nQuando a vida endurecer, é ela que vai lembrar quem a gente foi no nosso melhor momento."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Antes do balanço de metas e erros, faça outra lista: três boas lembranças de 2026.\n\nUm almoço, uma conversa, um dia comum que deu certo. Escreva. É isso que você leva para 2027."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "E se o ano foi ruim?",
+   "corpo": "O de Aliócha também foi: o discurso nasce de um enterro.\n\nA ideia não é fingir que tudo foi bom. É não deixar que o ruim apague o resto."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para fazer a sua lista hoje à noite.\n\nMande para quem está nas suas boas lembranças de 2026."
+  }
+ ]
+}
