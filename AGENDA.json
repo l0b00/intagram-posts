@@ -1331,5 +1331,65 @@
   "midia": [
    "stories/chamada tennyson deixa ir/story.mp4"
   ]
+ },
+ {
+  "id": "story pergunta comecar em 2027",
+  "quando": "2027-01-01T07:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/pergunta comecar em 2027/story.mp4"
+  ]
+ },
+ {
+  "id": "post kant ouse saber",
+  "quando": "2027-01-01T08:00:00-03:00",
+  "tipo": "IMAGEM",
+  "midia": [
+   "posts/kant ouse saber/slide_1.jpg"
+  ],
+  "legenda": "Kant: ouse saber. Sapere aude!\n\nEm 1784, Kant definiu o Esclarecimento como a saída da menoridade: aquele estado em que a gente não usa a própria cabeça sem que alguém diga o que pensar. E disse que o problema quase nunca é falta de inteligência; é falta de coragem.\n\nNo primeiro dia do ano, vale a pergunta: quantas decisões suas em 2026 foram de outra pessoa, do algoritmo ou do \"todo mundo faz\"?\n\nMande para quem pede opinião até para escolher o almoço.\n\nQue decisão de 2027 você quer tomar sozinho?\n\n#kant #filosofia #pensamentocritico #anonovo #reflexao"
+ },
+ {
+  "id": "reel platao o comeco da obra",
+  "quando": "2027-01-01T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/platao o comeco da obra/reel.mp4",
+   "reels/platao o comeco da obra/capa.jpg"
+  ],
+  "legenda": "Platão: o começo é a parte mais importante de qualquer obra.\n\nNa República (livro II), Platão diz isso falando da educação das crianças: é no começo que as coisas ganham forma. Vale para qualquer projeto.\n\nHoje é 1º de janeiro. Não precisa ser perfeito, precisa começar: a primeira página, o primeiro treino, a primeira conversa.\n\nMande para quem começa algo hoje.\n\nO que você começa hoje?\n\n#platao #filosofia #anonovo #recomeço #pensamentododia"
+ },
+ {
+  "id": "post thoreau viver deliberadamente",
+  "quando": "2027-01-01T12:30:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/thoreau viver deliberadamente/slide_1.jpg",
+   "posts/thoreau viver deliberadamente/slide_2.jpg",
+   "posts/thoreau viver deliberadamente/slide_3.jpg",
+   "posts/thoreau viver deliberadamente/slide_4.jpg",
+   "posts/thoreau viver deliberadamente/slide_5.jpg",
+   "posts/thoreau viver deliberadamente/slide_6.jpg",
+   "posts/thoreau viver deliberadamente/slide_7.jpg"
+  ],
+  "legenda": "Thoreau e Walden: viver deliberadamente, e não no piloto automático.\n\nEm 1845, Thoreau foi morar sozinho numa cabana perto do lago Walden para descobrir do que a vida precisa de verdade. O medo dele não era morrer; era chegar ao fim e perceber que não tinha vivido.\n\nAntes de encher 2027 de metas, ele sugeriria o contrário: simplificar. Arraste para ver como.\n\nSalve para reler quando a lista de 2027 pesar, e mande para quem começou o ano sem tempo para nada.\n\nO que você vai tirar da sua vida em 2027?\n\n#thoreau #walden #literatura #simplicidade #anonovo"
+ },
+ {
+  "id": "reel machado matamos o tempo",
+  "quando": "2027-01-01T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/machado matamos o tempo/reel.mp4",
+   "reels/machado matamos o tempo/capa.jpg"
+  ],
+  "legenda": "Machado de Assis: matamos o tempo; o tempo nos enterra.\n\nA frase está nas Memórias Póstumas de Brás Cubas, o livro narrado por um defunto. Ninguém melhor do que ele para saber quanto tempo se perde \"matando tempo\".\n\nRolar o feed sem ver nada, esperar segunda-feira, deixar para depois. Em 2027, um pouco menos disso já faz diferença.\n\nMande para quem só mata tempo.\n\nOnde você mais perde tempo sem perceber?\n\n#machadodeassis #brascubas #literaturabrasileira #livros #reflexao"
+ },
+ {
+  "id": "story chamada machado tempo",
+  "quando": "2027-01-01T21:00:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada machado tempo/story.mp4"
+  ]
  }
 ]

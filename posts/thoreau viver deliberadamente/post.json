@@ -1,0 +1,41 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Thoreau · Walden",
+   "titulo": "Antes da lista de metas de 2027, Thoreau faria outra pergunta: para que você vive?",
+   "subtitulo": "Dois anos numa cabana no bosque, e o que ele trouxe de lá."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "A experiência",
+   "corpo": "Em 1845, Henry David Thoreau construiu uma cabana perto do lago Walden, nos Estados Unidos, e morou lá sozinho por dois anos.\n\nNão era fuga. Era um teste: do que a vida precisa, de verdade?"
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Fui para os bosques porque queria viver deliberadamente, enfrentar só os fatos essenciais da vida e não descobrir, na hora da morte, que não tinha vivido.",
+   "autor": "Henry David Thoreau",
+   "obra": "Walden (cap. 2)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "Viver deliberadamente",
+   "corpo": "Deliberadamente quer dizer de propósito. Não no piloto automático, não só porque todo mundo faz.\n\nO medo dele não era morrer. Era chegar ao fim e perceber que só tinha passado pela vida."
+  },
+  {
+   "tipo": "citacao",
+   "texto": "Nossa vida se desperdiça em detalhes. Simplifique, simplifique.",
+   "autor": "Henry David Thoreau",
+   "obra": "Walden (cap. 2)"
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "Antes de acrescentar metas, tire algo da lista: um compromisso mantido só por hábito, um aplicativo, um \"sim\" que devia ser \"não\".\n\nDe cada coisa, pergunte: isso é essencial ou é só detalhe?"
+  },
+  {
+   "tipo": "fim",
+   "texto": "Salve para reler quando a lista de 2027 pesar.\n\nMande para quem começou o ano sem tempo para nada."
+  }
+ ]
+}

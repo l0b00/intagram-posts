@@ -140,3 +140,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2026-12-31 | 12:30 | carrossel | dostoievski uma boa lembranca | Dostoiévski, Os Irmãos Karamázov (Epílogo) | Discurso da pedra: nada é mais forte e útil que uma boa lembrança; lista de 3 boas lembranças de 2026 |
 | 2026-12-31 | 18:00 | reel | tennyson deixa o ano ir | Alfred Tennyson, In Memoriam (CVI) | Fora o velho, entre o novo; o ano está indo, deixa-o ir (virada do ano; música: chopin_noturno_op9_2) |
 | 2026-12-31 | 21:00 | story | chamada tennyson deixa ir | Tennyson | Chamada para o Reel das 18:00 |
+| 2027-01-01 | 07:30 | story | pergunta comecar em 2027 | (pergunta) | Qual é a primeira coisa que você quer começar em 2027 (resposta por DM; ligada ao Reel de Platão) |
+| 2027-01-01 | 08:00 | imagem | kant ouse saber | Kant, O que é o Esclarecimento? (1784) | Sapere aude: coragem de usar o próprio entendimento (decisões próprias em 2027) |
+| 2027-01-01 | 10:00 | reel | platao o comeco da obra | Platão, A República (II, 377a) | O começo é a parte mais importante de qualquer obra (1º de janeiro; música: bach_concerto_italiano_andante) |
+| 2027-01-01 | 12:30 | carrossel | thoreau viver deliberadamente | Thoreau, Walden (cap. 2) | Fui para os bosques para viver deliberadamente; "simplifique, simplifique": tirar da lista antes de pôr metas |
+| 2027-01-01 | 18:00 | reel | machado matamos o tempo | Machado de Assis, Memórias Póstumas de Brás Cubas | Matamos o tempo; o tempo nos enterra (perder tempo sem perceber; música: beethoven_sonata_ao_luar) |
+| 2027-01-01 | 21:00 | story | chamada machado tempo | Machado de Assis | Chamada para o Reel das 18:00 |

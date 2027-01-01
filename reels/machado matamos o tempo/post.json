@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "beethoven_sonata_ao_luar",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "Matando tempo\nde novo?",
+   "texto": "Matamos o tempo; o tempo nos enterra.",
+   "autor": "Machado de Assis",
+   "obra": "Memórias Póstumas de Brás Cubas",
+   "fim": "Mande para quem só mata tempo."
+  }
+ ]
+}
