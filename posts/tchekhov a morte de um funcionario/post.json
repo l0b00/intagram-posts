@@ -1,0 +1,39 @@
+{
+ "slides": [
+  {
+   "tipo": "capa",
+   "rotulo": "Tchekhov · A Morte de um Funcionário",
+   "titulo": "Um homem espirrou no teatro. E nunca mais conseguiu esquecer isso.",
+   "subtitulo": "O conto de 1883 sobre a gafe que a gente remói sozinho."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O espirro",
+   "corpo": "Tcherviakov, um funcionário público, está feliz no teatro. De repente, espirra. E percebe que respingou na careca de um general sentado à frente.\n\nPede desculpas. O general diz que não foi nada."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "As desculpas",
+   "corpo": "Mas Tcherviakov não sossega. Pede desculpas de novo no intervalo. No dia seguinte, vai ao gabinete do general pedir mais uma vez. E volta no outro dia.\n\nO general, que já tinha esquecido, acaba perdendo a paciência e o expulsa aos gritos."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O fim",
+   "corpo": "Tcherviakov volta para casa, deita no sofá sem tirar o uniforme e morre.\n\nTchekhov conta isso rindo. Mas o riso incomoda, porque a gente se reconhece."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "O que o conto mostra",
+   "corpo": "A gafe durou um segundo. O que matou Tcherviakov foi a história que ele contou para si mesmo depois.\n\nQuase sempre, a vergonha pesa muito mais em quem sente do que em quem viu. O general esqueceu na hora."
+  },
+  {
+   "tipo": "texto",
+   "titulo": "No dia a dia",
+   "corpo": "A mensagem que você acha que soou mal, a piada que não pegou, o nome que você errou na reunião.\n\nAntes de remoer, pergunte: a outra pessoa ainda está pensando nisso? Peça desculpas uma vez, com sinceridade. Depois, deixe ir."
+  },
+  {
+   "tipo": "fim",
+   "texto": "Mande para quem ainda remói um mico de anos atrás.\n\nSalve para reler na próxima vez que você quiser pedir desculpas pela quarta vez."
+  }
+ ]
+}

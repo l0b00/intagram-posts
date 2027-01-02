@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "bach_goldberg_aria",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "O plano deu errado?",
+   "texto": "É mau o plano que não pode ser mudado.",
+   "autor": "Publílio Siro",
+   "obra": "Sentenças",
+   "fim": "Mande para quem travou no plano A."
+  }
+ ]
+}

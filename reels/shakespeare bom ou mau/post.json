@@ -1,0 +1,14 @@
+{
+ "formato": "reel",
+ "musica": "chopin_preludio_op28_15",
+ "slides": [
+  {
+   "tipo": "reel",
+   "gancho": "O dia foi ruim mesmo?",
+   "texto": "Nada é bom ou mau; é o pensamento que o faz assim.",
+   "autor": "William Shakespeare",
+   "obra": "Hamlet (II, 2)",
+   "fim": "Mande para quem vê tudo cinza."
+  }
+ ]
+}

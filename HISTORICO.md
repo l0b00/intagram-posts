@@ -146,3 +146,9 @@ Um post por linha, o mais recente no fim. Usado para não repetir autores, livro
 | 2027-01-01 | 12:30 | carrossel | thoreau viver deliberadamente | Thoreau, Walden (cap. 2) | Fui para os bosques para viver deliberadamente; "simplifique, simplifique": tirar da lista antes de pôr metas |
 | 2027-01-01 | 18:00 | reel | machado matamos o tempo | Machado de Assis, Memórias Póstumas de Brás Cubas | Matamos o tempo; o tempo nos enterra (perder tempo sem perceber; música: beethoven_sonata_ao_luar) |
 | 2027-01-01 | 21:00 | story | chamada machado tempo | Machado de Assis | Chamada para o Reel das 18:00 |
+| 2027-01-02 | 07:30 | story | pergunta mico antigo | (pergunta) | Qual mico antigo ainda volta na sua cabeça antes de dormir (resposta por DM; ligada ao carrossel de Tchekhov) |
+| 2027-01-02 | 08:00 | imagem | pessoa todos os sonhos do mundo | Fernando Pessoa (Álvaro de Campos), Tabacaria | Não sou nada... à parte isso, tenho em mim todos os sonhos do mundo (sentir-se parado e sonhar muito no começo do ano) |
+| 2027-01-02 | 10:00 | reel | publilio siro plano que muda | Publílio Siro, Sentenças | É mau o plano que não pode ser mudado (ajustar metas de 2027 em vez de desistir; música: bach_goldberg_aria) |
+| 2027-01-02 | 12:30 | carrossel | tchekhov a morte de um funcionario | Tchekhov, A Morte de um Funcionário (1883) | O espirro no general: a gafe dura um segundo, o que pesa é a história que a gente remói depois |
+| 2027-01-02 | 18:00 | reel | shakespeare bom ou mau | Shakespeare, Hamlet (II, 2) | Nada é bom ou mau; é o pensamento que o faz assim (dia ruim, recontar a história; música: chopin_preludio_op28_15) |
+| 2027-01-02 | 21:00 | story | chamada shakespeare pensamento | Shakespeare | Chamada para o Reel das 18:00 (música: satie_gymnopedie_2_violao) |

@@ -1391,5 +1391,65 @@
   "midia": [
    "stories/chamada machado tempo/story.mp4"
   ]
+ },
+ {
+  "id": "story pergunta mico antigo",
+  "quando": "2027-01-02T07:30:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/pergunta mico antigo/story.mp4"
+  ]
+ },
+ {
+  "id": "post pessoa todos os sonhos do mundo",
+  "quando": "2027-01-02T08:00:00-03:00",
+  "tipo": "IMAGEM",
+  "midia": [
+   "posts/pessoa todos os sonhos do mundo/slide_1.jpg"
+  ],
+  "legenda": "Fernando Pessoa, Tabacaria: \"tenho em mim todos os sonhos do mundo\".\n\nNo poema, Álvaro de Campos (um dos heterônimos de Pessoa) olha pela janela e faz o balanço mais duro possível: não sou nada, nunca serei nada. E, no mesmo fôlego, admite que carrega todos os sonhos do mundo.\n\nÉ o contraste de muita gente no começo do ano: a sensação de estar parado e, ao mesmo tempo, uma lista enorme de vontades. Os dois cabem na mesma pessoa. O sonho não espera você se sentir pronto.\n\nMande para quem se sente nada, mas sonha tudo.\n\nQual sonho você ainda carrega, mesmo sem contar para ninguém?\n\n#fernandopessoa #tabacaria #alvarodecampos #poesia #literaturaportuguesa"
+ },
+ {
+  "id": "reel publilio siro plano que muda",
+  "quando": "2027-01-02T10:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/publilio siro plano que muda/reel.mp4",
+   "reels/publilio siro plano que muda/capa.jpg"
+  ],
+  "legenda": "Publílio Siro: é mau o plano que não pode ser mudado.\n\nPublílio foi um escravo sírio levado a Roma que virou autor de teatro famoso. Dele ficaram centenas de frases curtas, as Sentenças, e esta é uma das mais úteis.\n\nSegundo dia do ano, e talvez algum plano de 2027 já tenha saído do roteiro. Não é motivo para desistir: ajustar o caminho também é cumprir a meta.\n\nMande para quem travou no plano A.\n\nQual plano seu precisa de um ajuste, e não de um abandono?\n\n#filosofia #estoicismo #pensamentododia #metas2027 #reflexao"
+ },
+ {
+  "id": "post tchekhov a morte de um funcionario",
+  "quando": "2027-01-02T12:30:00-03:00",
+  "tipo": "CARROSSEL",
+  "midia": [
+   "posts/tchekhov a morte de um funcionario/slide_1.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_2.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_3.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_4.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_5.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_6.jpg",
+   "posts/tchekhov a morte de um funcionario/slide_7.jpg"
+  ],
+  "legenda": "Tchekhov e o conto do espirro: A Morte de um Funcionário (1883).\n\nUm funcionário espirra no teatro e respinga na careca de um general. O general diz que não foi nada, mas ele não para de pedir desculpas, dia após dia, até ser expulso aos gritos. O que o derruba não é a gafe, é a história que ele conta para si mesmo depois.\n\nQuem nunca ficou remoendo uma mensagem mal escrita ou uma piada que não pegou? Arraste para ver o conto e o que ele ensina.\n\nMande para quem ainda remói um mico de anos atrás, e salve para reler antes de pedir desculpas pela quarta vez.\n\nQual gafe você já remoeu mais do que devia?\n\n#tchekhov #literaturarussa #contos #ansiedade #livros"
+ },
+ {
+  "id": "reel shakespeare bom ou mau",
+  "quando": "2027-01-02T18:00:00-03:00",
+  "tipo": "REEL",
+  "midia": [
+   "reels/shakespeare bom ou mau/reel.mp4",
+   "reels/shakespeare bom ou mau/capa.jpg"
+  ],
+  "legenda": "Shakespeare, Hamlet: nada é bom ou mau; é o pensamento que o faz assim.\n\nHamlet diz isso aos amigos quando chama a Dinamarca de prisão. Para eles, não é; para ele, é. O lugar é o mesmo, muda o olhar.\n\nNão quer dizer que nada dói. Quer dizer que boa parte do peso de um dia ruim vem da história que a gente conta sobre ele. Dá para recontar.\n\nMande para quem vê tudo cinza.\n\nQue situação sua mudaria se você olhasse de outro jeito?\n\n#shakespeare #hamlet #literatura #filosofia #reflexao"
+ },
+ {
+  "id": "story chamada shakespeare pensamento",
+  "quando": "2027-01-02T21:00:00-03:00",
+  "tipo": "STORY",
+  "midia": [
+   "stories/chamada shakespeare pensamento/story.mp4"
+  ]
  }
 ]
